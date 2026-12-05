@@ -65,11 +65,11 @@
 
 
         function sendCode(el) {
-            $.ajaxSetup({
-                headers: {
-                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
-                }
-            });
+        $.ajaxSetup({
+            headers: {
+                'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
+            }
+        });
             if (phoneNumber.value == "") {
                 alert("پرکردن همه فیلد ها الزامیست");
             } else {
@@ -93,11 +93,11 @@
  
 
         function signUp(e) {
-            $.ajaxSetup({
-                headers: {
-                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
-                }
-            });
+        $.ajaxSetup({
+            headers: {
+                'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
+            }
+        });
             e.preventDefault()
             if (phoneNumber.value == "" || password.value == "" || code.value == "") {
                 alert("پرکردن همه ی فیلد ها الزامی است");
@@ -260,4 +260,85 @@
         }
     }
 
+
+
+
+
+
+    
+
+    // Fade-Up Effect When Scrolling
+const observer = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove("translate-y-10", "opacity-0");
+                entry.target.classList.add("translate-y-0", "opacity-100");
+                observer.unobserve(entry.target);
+            }
+        });
+    },
+    {threshold: 0.15,}
+);
+
+document.querySelectorAll(".reveal").forEach((section) => {
+    observer.observe(section);
+});
+
+//Burger Menu Function
+let black_background = document.getElementById("black_background");
+let menu_screen = document.getElementById("menu_screen");
+
+function hamberger_menu_items(tab) {
+    if(tab == 'click'){
+        black_background.classList.remove("invisible", 'opacity-0');
+        menu_screen.classList.remove("translate-x-full");
+    }
+    if(tab == 'close'){
+        black_background.classList.add("invisible", 'opacity-0');
+        menu_screen.classList.add("translate-x-full");
+    }
+}
+
+//Unmuting the Video After Click
+function unmuteVideo(btn) {
+  const video = document.querySelector("video");
+  const mutedSvg = btn.querySelector("#muted");
+  const unmutedSvg = btn.querySelector("#unmuted");
+
+  btn.style.pointerEvents = "none";
+  btn.style.transition = "opacity 500ms ease";
+  btn.style.opacity = "1";
+
+  mutedSvg.classList.add("hidden");
+  unmutedSvg.classList.remove("hidden");
+
+  video.muted = false;
+  video.loop = false;
+
+  setTimeout(() => {
+    btn.style.opacity = "0";
+    setTimeout(() => {
+      btn.style.display = "none";
+    }, 500);
+  }, 1000);
+}
+
+//FAQ Elements Toggle Function
+let faq = document.querySelectorAll('.faq');
+faq.forEach((item)=>{
+    item.addEventListener('click', function(){
+        if(item.parentElement.classList.contains('max-h-18')) {
+            faq.forEach((box)=> {
+                box.parentElement.classList.remove('max-h-100');
+                box.parentElement.classList.add('max-h-18');
+            });
+        }
+        item.parentElement.classList.toggle('max-h-18');
+        item.parentElement.classList.toggle('max-h-100');
+        item.parentElement.classList.toggle('bg-[#160F46]');
+        item.parentElement.classList.toggle('text-[#fafafa]');
+        item.querySelector('svg').classList.toggle('-rotate-90');
+    });
+});
 //mahdi
