@@ -203,7 +203,7 @@
 
     <header class="relative h-[calc(100dvh)] md:h-dvh w-full flex justify-center">
         <div class="absolute w-full h-[100%] top-0 right-0 bg-black/40 "></div>
-        <img src="{{asset('assets/img/hero.png')}}" class="h-full w-full object-cover" alt="hero-background">
+        <img src="{{asset('assets/img/hero (1).webp')}}" class="h-full w-full object-cover" alt="hero-background">
         <div class="absolute top-0 w-10/12 h-[98%] flex flex-col justify-between">
             <div class="h-[90%]">
                 <nav class="lg:grid lg:grid-cols-3 md:grid md:grid-cols-3 flex justify-between items-center">
