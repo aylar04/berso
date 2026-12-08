@@ -32,12 +32,12 @@
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class=" max-xl:size-8 size-9 max-sm:size-7">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class=" max-xl:size-8 size-9 max-sm:size-7 text-blue-600">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75" />
                                     </svg>
                                 </div>
                                 <p class="text-gray-600 max-md:text-xs max-xl:text-sm">
-                                    <span class="block text-black text-2xl max-xl:text-xl font-semibold max-md:text-lg">١۰+</span>
+                                    <span class="block text-black text-xl max-xl:text-lg font-semibold max-md:text-base">10+</span>
                                     <span>پروژه موفق</span>
                                 </p>
                             </div>
@@ -48,13 +48,14 @@
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="max-xl:size-8 size-9 max-sm:size-7">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75" />
+                                   
+                                    <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 512 388.14" class="max-xl:size-8 size-9 max-sm:size-7 fill-blue-600">
+                                        <path d="m360 .02 21.53 1.12c10.07.51 17.88 9.18 17.35 19.23l-1.03 19.95c9.64 3.42 18.64 8.11 26.85 13.82l15.59-14.05c7.49-6.75 19.12-6.16 25.88 1.34l14.43 16c6.76 7.49 6.15 19.13-1.33 25.88l-16.73 15.11c4.1 8.45 7.18 17.49 9.1 26.93l22.97 1.19c10.07.51 17.88 9.16 17.36 19.24l-1.11 21.52c-.51 10.07-9.18 17.88-19.24 17.36l-23.2-1.2a113.69 113.69 0 0 1-11.88 25.56l15.37 17.05c6.75 7.48 6.15 19.13-1.34 25.88l-16 14.44c-7.49 6.75-19.13 6.13-25.88-1.34l-14.53-16.1c-8.53 4.66-17.71 8.26-27.34 10.63v-56.17c20.01-8.72 34.46-28.18 35.66-51.46 1.69-32.79-23.52-60.74-56.31-62.43-19.74-1.01-37.73 7.72-49.29 21.99h-66.17c3.42-10.11 8.2-19.55 14.12-28.14l-10.52-11.66c-6.75-7.48-6.15-19.13 1.33-25.88l16.02-14.44c7.47-6.74 19.12-6.14 25.87 1.34l11.38 12.6c9.64-4.74 20.03-8.15 30.91-10.02l.93-17.92C341.28 7.32 349.93-.49 360 .02zM188.23 257.05h-25.91c-.83 0-1.47.66-1.47 1.49v54.6c0 .83.64 1.49 1.47 1.49h25.88c.83 0 1.48-.66 1.48-1.49v-54.6c0-.82-.62-1.49-1.45-1.49zM19.91 141.15h93.21v-25.76c0-7.76 6.34-14.1 14.09-14.1h96.13c7.75 0 14.09 6.34 14.09 14.1v25.76h93.21c10.9 0 19.91 9.02 19.91 19.91v48.1c-22.51 15.43-45.73 28.58-69.67 39.31-24.07 10.78-48.89 19.14-74.57 24.91v-19.23c0-8.88-7.15-16.04-16.03-16.04h-30.04c-8.88 0-16.03 7.16-16.03 16.04v18.79C119.22 267.21 95 259 71.52 248.47 46.93 237.46 23.1 223.85 0 207.87v-46.81c0-10.91 9.01-19.91 19.91-19.91zm330.64 96.54v130.54a19.7 19.7 0 0 1-5.87 14.04c-3.63 3.61-8.6 5.87-14.04 5.87H19.91c-5.5 0-10.46-2.26-14.03-5.87C2.25 378.64 0 373.68 0 368.23V236.49c19.65 12.6 39.88 23.62 60.68 32.94 26.85 12.05 54.69 21.26 83.55 27.42v20.68c0 8.88 7.16 16.04 16.04 16.04h30.04c8.87 0 16.03-7.16 16.03-16.04v-20.3c29.41-6.16 58.01-15.52 85.42-27.82 20.14-9.02 39.73-19.63 58.79-31.72zm-212.56-117.2c-.95 0-1.79.85-1.79 1.8v18.31h78.13v-18.31c0-.96-.85-1.8-1.79-1.8h-74.55z" />
                                     </svg>
                                 </div>
                                 <p class="text-gray-600 max-md:text-xs max-xl:text-sm">
-                                    <span class="block text-black text-2xl max-xl:text-xl font-semibold max-md:text-lg">١۰+</span>
-                                    <span>پروژه موفق</span>
+                                    <span class="block text-black text-xl max-xl:text-lg font-semibold max-md:text-base">3 سال</span>
+                                    <span>تجربه کاری </span>
                                 </p>
                             </div>
 
@@ -64,13 +65,11 @@
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="max-xl:size-8 size-9 max-sm:size-7">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75" />
-                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="max-xl:size-7 size-8 max-sm:size-6 fill-blue-600"><path d="M304 128a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM49.3 464H398.7c-8.9-63.3-63.3-112-129-112H178.3c-65.7 0-120.1 48.7-129 112zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3z"/></svg>
                                 </div>
                                 <p class="text-gray-600 max-md:text-xs max-xl:text-sm">
-                                    <span class="block text-black text-2xl max-xl:text-xl font-semibold max-md:text-lg">١۰+</span>
-                                    <span>پروژه موفق</span>
+                                    <span class="block text-black text-xl max-xl:text-lg font-semibold max-md:text-base">98%</span>
+                                    <span>رضایت مشتریان</span>
                                 </p>
                             </div>
                         </div>
@@ -119,62 +118,94 @@
         <!-- Value Proposition Section -->
         <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="py-25 flex justify-between items-center gap-10 max-xl:flex-col max-xl:-order-1">
+                <div class="py-15 flex justify-between items-center gap-5 max-lg:flex-col max-lg:-order-1">
 
                     <!-- right content -->
-                    <div class="w-50/100 max-xl:w-full max-xl:order-2 grid 2xl:grid-cols-3 xl:grid-cols-2 md:grid-cols-3 grid-cols-2 max-sm:grid-cols-1 gap-5">
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
-                            <p class="font-bold max-md:text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                    <div class="xl:w-55/100 lg:w-1/2 max-lg:w-full max-lg:order-2 grid xl:grid-cols-3 max-lg:grid-cols-3 max-md:grid-cols-2 lg:grid-cols-2  sm:gap-3 gap-1.5">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-600">
-                            <p class="font-bold select-none max-md:text-sm max-md:font-semibold">پشتیبانی واقعی</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-700">
-                            <p class="font-bold select-none max-md:text-sm max-md:font-semibold">کیفیت و خلاقیت</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-800">
-                            <p class="font-bold select-none max-md:text-sm max-md:font-semibold">نتیجه محور</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-900">
-                            <p class="font-bold select-none max-md:text-sm max-md:font-semibold">تعهد به زمان</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="w-full flex justify-between items-center p-5 border rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-1000">
-                            <p class="font-bold select-none max-md:text-sm max-md:font-semibold">قیمت&#x200C;گذاری شفاف</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 max-md:w-4.5">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
-                            </svg>
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                            <div class="flex flex-col gap-1">
+                                <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
+                                <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
+                            </div>
+                            <div class="sm:p-2 p-1.5 bg-[#092E5A] rounded-full">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 max-lg:size-4 max-sm:size-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
                         </div>
+                      
+                       
                     </div>
 
                     <!-- seperator line -->
-                    <div class="max-xl:order-1 max-xl:w-full max-xl:h-auto h-80 border border-cyan-400 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-400"></div>
+                    <div class="max-lg:order-1 max-lg:w-2/3 max-lg:h-auto h-32 border border-cyan-400 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-400"></div>
 
                     <!-- top content (xl and lower) -->
-                    <div class="w-50/100 max-xl:w-full flex justify-between items-center gap-10">
+                    <div class="xl:w-45/100 lg:w-1/2 max-lg:w-full flex justify-between items-center gap-1">
                         <!-- center content -->
-                        <div class="xl:w-50/100 lg:w-50/100 sm:w-60/100 max-sm:text-center flex flex-col justify-center gap-5 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200">
-                            <p class="text-xl max-md:text-sm text-cyan-400 select-none">ارزش های پیشنهادی ما</p>
-                            <h2 class="text-3xl/12 max-md:text-xl/8 font-bold select-none">چرا برسو را انتخاب کنید؟</h2>
-                            <p class="max-w-220 text-lg/8 max-md:text-sm/6 text-gray-300">ما با ارائه خدماتی حرفه&#x200C;ای و متناسب با نیاز کسب&#x200C;وکار شما، مسیر رشد دیجیتال را ساده&#x200C;تر، سریع&#x200C;تر و مطمئن&#x200C;تر می&#x200C;کنیم.</p>
+                        <div class="lg:w-67/100 sm:w-80/100 max-sm:text-center flex flex-col justify-center gap-5 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200">
+                            <p class="max-xl:text-sm text-cyan-400 select-none">ارزش های پیشنهادی ما</p>
+                            <h2 class="xl:text-2xl lg:text-xl max-md:text-xl/8 font-bold select-none">چرا برسو را انتخاب کنید؟</h2>
+                            <p class="xl:text-sm text-xs text-gray-300">ما با ارائه خدماتی حرفه&#x200C;ای و متناسب با نیاز کسب&#x200C;وکار شما، مسیر رشد دیجیتال را ساده&#x200C;تر، سریع&#x200C;تر و مطمئن&#x200C;تر می&#x200C;کنیم.</p>
                         </div>
 
                         <!-- left content -->
-                        <img class="xl:w-50/100 lg:w-30/100 sm:w-40/100 sm:block hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out" src="{{asset('assets/img/question-bubble.webp')}}" alt="question mark image">
+                        <img class="lg:w-33/100 sm:w-20/100 sm:block hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out" src="{{asset('assets/img/value Proposition.webp')}}" alt="question mark image">
                     </div>
                 </div>
             </div>
