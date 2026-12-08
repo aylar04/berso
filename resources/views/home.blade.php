@@ -48,7 +48,7 @@
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
-                                   
+
                                     <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 512 388.14" class="max-xl:size-8 size-9 max-sm:size-7 fill-blue-600">
                                         <path d="m360 .02 21.53 1.12c10.07.51 17.88 9.18 17.35 19.23l-1.03 19.95c9.64 3.42 18.64 8.11 26.85 13.82l15.59-14.05c7.49-6.75 19.12-6.16 25.88 1.34l14.43 16c6.76 7.49 6.15 19.13-1.33 25.88l-16.73 15.11c4.1 8.45 7.18 17.49 9.1 26.93l22.97 1.19c10.07.51 17.88 9.16 17.36 19.24l-1.11 21.52c-.51 10.07-9.18 17.88-19.24 17.36l-23.2-1.2a113.69 113.69 0 0 1-11.88 25.56l15.37 17.05c6.75 7.48 6.15 19.13-1.34 25.88l-16 14.44c-7.49 6.75-19.13 6.13-25.88-1.34l-14.53-16.1c-8.53 4.66-17.71 8.26-27.34 10.63v-56.17c20.01-8.72 34.46-28.18 35.66-51.46 1.69-32.79-23.52-60.74-56.31-62.43-19.74-1.01-37.73 7.72-49.29 21.99h-66.17c3.42-10.11 8.2-19.55 14.12-28.14l-10.52-11.66c-6.75-7.48-6.15-19.13 1.33-25.88l16.02-14.44c7.47-6.74 19.12-6.14 25.87 1.34l11.38 12.6c9.64-4.74 20.03-8.15 30.91-10.02l.93-17.92C341.28 7.32 349.93-.49 360 .02zM188.23 257.05h-25.91c-.83 0-1.47.66-1.47 1.49v54.6c0 .83.64 1.49 1.47 1.49h25.88c.83 0 1.48-.66 1.48-1.49v-54.6c0-.82-.62-1.49-1.45-1.49zM19.91 141.15h93.21v-25.76c0-7.76 6.34-14.1 14.09-14.1h96.13c7.75 0 14.09 6.34 14.09 14.1v25.76h93.21c10.9 0 19.91 9.02 19.91 19.91v48.1c-22.51 15.43-45.73 28.58-69.67 39.31-24.07 10.78-48.89 19.14-74.57 24.91v-19.23c0-8.88-7.15-16.04-16.03-16.04h-30.04c-8.88 0-16.03 7.16-16.03 16.04v18.79C119.22 267.21 95 259 71.52 248.47 46.93 237.46 23.1 223.85 0 207.87v-46.81c0-10.91 9.01-19.91 19.91-19.91zm330.64 96.54v130.54a19.7 19.7 0 0 1-5.87 14.04c-3.63 3.61-8.6 5.87-14.04 5.87H19.91c-5.5 0-10.46-2.26-14.03-5.87C2.25 378.64 0 373.68 0 368.23V236.49c19.65 12.6 39.88 23.62 60.68 32.94 26.85 12.05 54.69 21.26 83.55 27.42v20.68c0 8.88 7.16 16.04 16.04 16.04h30.04c8.87 0 16.03-7.16 16.03-16.04v-20.3c29.41-6.16 58.01-15.52 85.42-27.82 20.14-9.02 39.73-19.63 58.79-31.72zm-212.56-117.2c-.95 0-1.79.85-1.79 1.8v18.31h78.13v-18.31c0-.96-.85-1.8-1.79-1.8h-74.55z" />
                                     </svg>
@@ -65,7 +65,9 @@
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="max-xl:size-7 size-8 max-sm:size-6 fill-blue-600"><path d="M304 128a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM49.3 464H398.7c-8.9-63.3-63.3-112-129-112H178.3c-65.7 0-120.1 48.7-129 112zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3z"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="max-xl:size-7 size-8 max-sm:size-6 fill-blue-600">
+                                        <path d="M304 128a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM49.3 464H398.7c-8.9-63.3-63.3-112-129-112H178.3c-65.7 0-120.1 48.7-129 112zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3z" />
+                                    </svg>
                                 </div>
                                 <p class="text-gray-600 max-md:text-xs max-xl:text-sm">
                                     <span class="block text-black text-xl max-xl:text-lg font-semibold max-md:text-base">98%</span>
@@ -188,8 +190,8 @@
                                 </svg>
                             </div>
                         </div>
-                      
-                       
+
+
                     </div>
 
                     <!-- seperator line -->
@@ -214,13 +216,13 @@
         <!-- Business Idea Section -->
         <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="w-full max-lg:relative pt-25 pb-42 md:pb-45 lg:pb-25 flex max-lg:flex-col justify-between items-center gap-10">
+                <div class="py-15 w-full max-lg:relative  flex max-lg:flex-col justify-between items-center gap-10">
 
                     <!-- right-content -->
-                    <div class="xl:w-30/100 lg:w-45/100 w-full max-sm:text-center flex flex-col">
-                        <h2 class="text-3xl/12 font-bold select-none max-md:text-xl/8">ایده هایی که برای کسب&#x200C;وکارتان داریم...</h2>
-                        <p class="my-2 text-lg/8 text-gray-600 max-md:text-sm/6">ما در هر یک از این حوزه ها با تخصص و تجربه&#x200C;ای که داریم، راهکار هایی می&#x200C;دهیم که به رشد کسب&#x200C;وکارتان کمک می&#x200C;کند.</p>
-                        <a href="##" class="max-lg:absolute max-lg:bottom-25 max-lg:left-0 self-start max-sm:self-center max-md:px-2 max-md:py-1 mt-5 border-2 border-blue-600 rounded-4xl px-5 py-2 flex gap-2 text-xl text-blue-600 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-blue-600 hover:text-[#fafafa] hover:font-bold active:-translate-x-1 active:bg-blue-600 active:text-[#fafafa] active:font-bold focus:bg-blue-600 focus:text-[#fafafa] focus:font-bold md:delay-50">
+                    <div class="2xl:w-40/100 xl:w-30/100 lg:w-35/100 w-full max-sm:text-center flex flex-col">
+                        <h2 class="text-3xl font-bold select-none max-md:text-xl/8">ایده هایی که برای کسب&#x200C;وکارتان داریم...</h2>
+                        <p class="my-2 text-gray-600 max-md:text-sm/6">ما در هر یک از این حوزه ها با تخصص و تجربه&#x200C;ای که داریم، راهکار هایی می&#x200C;دهیم که به رشد کسب&#x200C;وکارتان کمک می&#x200C;کند.</p>
+                        <a href="##" class="max-lg:hidden self-start max-sm:self-center max-md:px-2 max-md:py-1 mt-5 border-2 border-blue-600 rounded-4xl px-5 py-2 flex gap-2 text-xl text-blue-600 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-blue-600 hover:text-[#fafafa] hover:font-bold active:-translate-x-1 active:bg-blue-600 active:text-[#fafafa] active:font-bold focus:bg-blue-600 focus:text-[#fafafa] focus:font-bold md:delay-50">
                             مشاهده همه
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
                                 <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
@@ -229,33 +231,31 @@
                     </div>
 
                     <!-- left-content -->
-                    <div class="w-full 2xl:w-60/100 xl:w-70/100 lg:w-55/100 grid xl:grid-cols-3 sm:grid-cols-2 gap-10">
+                    <div class="w-full 2xl:w-60/100 xl:w-70/100 lg:w-65/100 grid xl:grid-cols-2 sm:grid-cols-2 gap-7">
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-300">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-yellow-700 z-2 transition-all hover:bg-yellow-200 focus:bg-yellow-200 focus:outline-none hover:translate-y-2 active:translate-y-2 sm:hover:translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-yellow-100 duration-250 ease-in-out sm:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-yellow-700 z-2 transition-all hover:bg-yellow-200 focus:bg-yellow-200 focus:outline-none hover:translate-y-2 active:translate-y-2 sm:hover:translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-yellow-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">طلا فروشی</p>
-                                    <div class="flex relative justify-center items-center">
-                                        <svg class="size-8 z-[1]" fill="#160F46" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                                            <g id="SVGRepo_iconCarrier">
-                                                <path d="M1.188,21.584A1,1,0,0,0,2,22H22a1,1,0,0,0,.948-1.316l-2-6A1,1,0,0,0,20,14H17.72L15.948,8.684A1,1,0,0,0,15,8H9a1,1,0,0,0-.948.684L6.28,14H4a1,1,0,0,0-.948.684l-2,6A1,1,0,0,0,1.188,21.584ZM12,17.839,11.387,16h1.226ZM19.279,16l1.333,4H13.388l1.333-4ZM9.721,10h4.558l1.333,4H8.388Zm-5,6H9.279l1.333,4H3.388ZM12,6a1,1,0,0,1-1-1V3a1,1,0,0,1,2,0V5A1,1,0,0,1,12,6Zm7.071-1.071a1,1,0,0,1,0,1.414L17.657,7.757a1,1,0,0,1-1.414-1.414l1.414-1.414A1,1,0,0,1,19.071,4.929ZM6.343,7.757,4.929,6.343A1,1,0,0,1,6.343,4.929L7.757,6.343A1,1,0,1,1,6.343,7.757ZM3,11H5a1,1,0,0,1,0,2H3a1,1,0,0,1,0-2Zm16,0h2a1,1,0,0,1,0,2H19a1,1,0,0,1,0-2Z"></path>
-                                            </g>
+                                    <p class="text-xl max-md:text-lg font-bold">طلا فروشی</p>
+                                    <div class="flex relative justify-center items-center bg-yellow-200 p-1 rounded-lg">
+
+                                        <svg class="size-8 z-[1] fill-yellow-600" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                            <title>gold-bar</title>
+                                            <path d="M11.652 19.245l-0.001-0.001-0.005-0.003zM30.671 16.098l-2.207-5.839-8.022-4.361-16.624 8.861-2.431 6.495 9.8 5.214 0.161-7.067-7.624-4.353 0.654 0.346-0.373-0.215 1.332 0.708-1.212-0.708 7.526 4.065 16.205-8.376-2.594 1.424 3.037-1.551-6.011 3.183-10.434 5.727-0.668 6.816 19.484-10.371zM11.976 17.206l-4.389-2.342 4.269 1.32 13.070-5.8-12.95 6.822z"></path>
                                         </svg>
-                                        <div class="absolute bg-yellow-200 size-10 rounded-lg"></div>
+                                        <!-- <div class="absolute bg-yellow-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 overflow-hidden">
-                                    <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
+                                    <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایتهوه فراوان هنگام فکر کردن به موضوعات مختلف نی مستمر وبسایتهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن هوه ت من</p>
                                 </div>
                             </a>
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-400">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-[#5C4221] z-2 transition-all hover:bg-[#E7D3B4] focus:bg-[#E7D3B4] focus:outline-none hover:translate-y-2 active:translate-y-3 xl:hover:-translate-y-3 xl:hover:translate-x-0 sm:hover:-translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-[#F5EBDD] duration-250 ease-in-out sm:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-[#5C4221] z-2 transition-all hover:bg-[#E7D3B4] focus:bg-[#E7D3B4] focus:outline-none hover:translate-y-2 active:translate-y-3 xl:hover:-translate-y-3 xl:hover:translate-x-0 sm:hover:-translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-[#F5EBDD] duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">کافه و رستوران</p>
-                                    <div class="flex relative justify-center items-center">
+                                    <p class="text-xl max-md:text-lg font-bold">کافه و رستوران</p>
+                                    <div class="flex relative justify-center items-center bg-[#E7D3B4] p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
@@ -265,20 +265,20 @@
                                                 </g>
                                             </g>
                                         </svg>
-                                        <div class="absolute bg-[#E7D3B4] size-10 rounded-lg"></div>
+                                        <!-- <div class="absolute "></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 overflow-hidden">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-purple-900 z-2 transition-all hover:bg-purple-200 focus:bg-purple-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:-translate-x-2 xl:hover:-translate-y-2 sm:hover:translate-x-3 active:shadow-none md:active:bg-purple-100 duration-250 ease-in-out sm:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-purple-900 z-2 transition-all hover:bg-purple-200 focus:bg-purple-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:-translate-x-2 xl:hover:-translate-y-2 sm:hover:translate-x-3 active:shadow-none md:active:bg-purple-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">بازی های فکری</p>
-                                    <div class="flex relative justify-center items-center">
+                                    <p class="text-xl max-md:text-lg font-bold">بازی های فکری</p>
+                                    <div class="flex relative justify-center items-center p-1 bg-purple-200 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
@@ -288,20 +288,20 @@
                                                 </g>
                                             </g>
                                         </svg>
-                                        <div class="absolute bg-purple-200 size-10 rounded-lg"></div>
+                                        <!-- <div class="absolute bg-purple-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 overflow-hidden">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-600">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-green-900 z-2 transition-all hover:bg-green-200 focus:bg-green-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:translate-x-2 xl:hover:translate-y-2 sm:hover:-translate-x-3 active:shadow-none md:active:bg-green-100 duration-250 ease-in-out sm:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-green-900 z-2 transition-all hover:bg-green-200 focus:bg-green-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:translate-x-2 xl:hover:translate-y-2 sm:hover:-translate-x-3 active:shadow-none md:active:bg-green-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">معلمان</p>
-                                    <div class="flex relative justify-center items-center">
+                                    <p class="text-xl max-md:text-lg font-bold">معلمان</p>
+                                    <div class="flex relative justify-center items-center bg-green-200 p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
@@ -311,20 +311,20 @@
                                                 <path d="M21.4 15V9" stroke="#160F46" stroke-width="2.208" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </g>
                                         </svg>
-                                        <div class="absolute bg-green-200 size-10 rounded-lg"></div>
+                                        <!-- <div class="absolute bg-green-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 overflow-hidden">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-700">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-blue-900 z-2 transition-all hover:bg-blue-200 focus:bg-blue-200 focus:outline-none max-sm:hover:translate-y-2 sm:hover:translate-x-2 sm:hover:translate-y-2 xl:hover:translate-y-3 xl:hover:translate-x-0 active:translate-y-2 active:shadow-none md:active:bg-blue-100 duration-250 ease-in-out md:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-blue-900 z-2 transition-all hover:bg-blue-200 focus:bg-blue-200 focus:outline-none max-sm:hover:translate-y-2 sm:hover:translate-x-2 sm:hover:translate-y-2 xl:hover:translate-y-3 xl:hover:translate-x-0 active:translate-y-2 active:shadow-none md:active:bg-blue-100 duration-250 ease-in-out md:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">پزشکان</p>
-                                    <div class="flex relative justify-center items-center">
+                                    <p class="text-xl max-md:text-lg font-bold">پزشکان</p>
+                                    <div class="flex relative justify-center items-center bg-blue-200 p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" fill="#160F46" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
@@ -332,36 +332,39 @@
                                                 <path d="M21,12.812V16A7,7,0,0,1,7,16V14.92A7.006,7.006,0,0,1,1,8V2A1,1,0,0,1,2,1H5A1,1,0,0,1,5,3H3V8A5,5,0,0,0,13,8V3H11a1,1,0,0,1,0-2h3a1,1,0,0,1,1,1V8a7.006,7.006,0,0,1-6,6.92V16a5,5,0,0,0,10,0V12.812a3,3,0,1,1,2,0Z"></path>
                                             </g>
                                         </svg>
-                                        <div class="absolute bg-blue-200 size-10 rounded-lg"></div>
+                                        <!-- <div class="absolute bg-blue-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 max-sm:py-0 overflow-hidden">
+                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0  overflow-hidden">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-800">
-                            <a href="##" class="h-50 max-sm:h-auto flex flex-col gap-5 p-5 border rounded-lg shadow-md shadow-stone-900 z-2 transition-all hover:bg-stone-200 focus:bg-stone-200 focus:outline-none hover:translate-y-2 sm:hover:-translate-x-2 active:translate-y-2 hover:translate-y-2 active:shadow-none md:active:bg-[#F0F0EE] duration-250 ease-in-out sm:delay-100">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-stone-900 z-2 transition-all hover:bg-stone-200 focus:bg-stone-200 focus:outline-none hover:translate-y-2 sm:hover:-translate-x-2 active:translate-y-2 hover:translate-y-2 active:shadow-none md:active:bg-[#F0F0EE] duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
-                                    <p class="text-xl max-md:text-base font-bold">وکلا</p>
-                                    <div class="flex relative justify-center items-center">
-                                        <svg class="size-8 z-[1]" fill="#160F46" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                                            <g id="SVGRepo_iconCarrier">
-                                                <path d="M6.314,18.022l5,4.707a1,1,0,0,0,1.372,0l5-4.707a1,1,0,0,0,.28-.985L15.091,6.212,17.8,2.6A1,1,0,0,0,17,1H7a1,1,0,0,0-.8,1.6L8.909,6.212,6.034,17.037A1,1,0,0,0,6.314,18.022ZM15,3,13.5,5h-3L9,3ZM10.769,7h2.462l2.649,9.975L12,20.627,8.12,16.975Z"></path>
-                                            </g>
+                                    <p class="text-xl max-md:text-lg font-bold">وکلا</p>
+                                    <div class="flex bg-stone-200 p-1 rounded-lg justify-center items-center">
+
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-8 z-[1]" fill="#160F46" fill="#e3e3e3">
+                                            <path d="M4,21V19H16v2H4Zm5.65-4.85L4,10.5L6.1,8.35L11.8,14L9.65,16.15ZM16,9.8L10.35,4.1L12.5,2l5.65,5.65L16,9.8ZM20.6,20L7.55,6.95l1.4-1.4L22,18.6L20.6,20Z" />
                                         </svg>
-                                        <div class="absolute bg-stone-200 size-10 rounded-lg"></div>
+
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0 overflow-hidden">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
                     </div>
+                    <a href="##" class="lg:hidden self-end max-sm:self-center max-md:px-2 max-md:py-1 border-2 border-blue-600 rounded-4xl px-5 py-2 flex gap-2 text-xl text-blue-600 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-blue-600 hover:text-[#fafafa] hover:font-bold active:-translate-x-1 active:bg-blue-600 active:text-[#fafafa] active:font-bold focus:bg-blue-600 focus:text-[#fafafa] focus:font-bold md:delay-50">
+                        مشاهده همه
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                            <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
                 </div>
             </div>
         </section>
