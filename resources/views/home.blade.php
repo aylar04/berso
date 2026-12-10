@@ -372,11 +372,11 @@
         <!-- Portfolio Section -->
         <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="max-xl:relative pt-25 pb-38 md:pb-45 xl:pb-25 flex max-xl:flex-col justify-between items-center gap-10">
+                <div class="max-xl:relative py-15 flex max-xl:flex-col justify-between items-center gap-10">
 
                     <!-- right content -->
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-500">
+                        <!-- <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-500">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
                         <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-400">
@@ -384,7 +384,8 @@
                         </div>
                         <div class="lg:w-1/3 border border-[#fafafa] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-300">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
+                        </div> -->
+                        <div class=""></div>
                     </div>
 
                     <!-- left content -->
@@ -408,7 +409,7 @@
             <div class="w-10/12 mx-auto">
                 <div class="max-xl:relative pt-25 pb-38 md:pb-45 xl:pb-25 flex max-xl:flex-col justify-between items-center gap-10">
 
-                    <!-- right content -->
+                    
                     <div class="2xl:w-20/100 xl:w-30/100 w-full max-xl:-order-1 flex flex-col justify-center gap-5">
                         <h2 class="text-3xl/12 max-md:text-xl/8 font-bold select-none">نظرات مشتریان</h2>
                         <p class="text-lg/8 max-md:text-sm/6 text-gray-600">ما افتخار همکاری با کسب&#x200C;وکار های مختلف را داریم و با افتخار نظرات برخی از آنها را به شما نشان می&#x200C;دهیم.</p>
@@ -420,7 +421,7 @@
                         </a>
                     </div>
 
-                    <!-- left-content -->
+                    
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
                         <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-300">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
