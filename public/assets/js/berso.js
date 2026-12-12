@@ -327,13 +327,13 @@ function unmuteVideo(btn) {
 let faq = document.querySelectorAll('.faq');
 faq.forEach((item)=>{
     item.addEventListener('click', function(){
-        if(item.parentElement.classList.contains('max-h-18')) {
+        if(item.parentElement.classList.contains('max-h-15')) {
             faq.forEach((box)=> {
                 box.parentElement.classList.remove('max-h-100');
-                box.parentElement.classList.add('max-h-18');
+                box.parentElement.classList.add('max-h-15');
             });
         }
-        item.parentElement.classList.toggle('max-h-18');
+        item.parentElement.classList.toggle('max-h-15');
         item.parentElement.classList.toggle('max-h-100');
         item.parentElement.classList.toggle('bg-[#160F46]');
         item.parentElement.classList.toggle('text-[#fafafa]');

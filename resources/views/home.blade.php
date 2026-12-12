@@ -207,7 +207,7 @@
                         </div>
 
                         <!-- left content -->
-                        <img class="lg:w-33/100 sm:w-20/100 sm:block hidden hover:scale-120 active:scale-120 hover:saturate-150 active:saturate-150 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out" src="{{asset('assets/img/value Proposition.webp')}}" alt="question mark image">
+                        <img class="lg:w-33/100 sm:w-20/100 sm:block hidden hover:scale-120 active:scale-120 hover:saturate-150 active:saturate-150 hover:-rotate-10 active:-rotate-10 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out" src="{{asset('assets/img/value Proposition.webp')}}" alt="question mark image">
                     </div>
                 </div>
             </div>
@@ -237,7 +237,7 @@
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">طلا فروشی</p>
                                     <div class="flex relative justify-center items-center bg-yellow-200 p-1 rounded-lg">
-                                        <svg class="size-8 z-[1]" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                        <svg class="size-8 z-[1] fill-yellow-600" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
                                             <title>gold-bar</title>
                                             <path d="M11.652 19.245l-0.001-0.001-0.005-0.003zM30.671 16.098l-2.207-5.839-8.022-4.361-16.624 8.861-2.431 6.495 9.8 5.214 0.161-7.067-7.624-4.353 0.654 0.346-0.373-0.215 1.332 0.708-1.212-0.708 7.526 4.065 16.205-8.376-2.594 1.424 3.037-1.551-6.011 3.183-10.434 5.727-0.668 6.816 19.484-10.371zM11.976 17.206l-4.389-2.342 4.269 1.32 13.070-5.8-12.95 6.822z"></path>
                                         </svg>
@@ -374,11 +374,11 @@
         <!-- Portfolio Section -->
         <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="max-xl:relative py-15 flex max-xl:flex-col justify-between items-center gap-10">
+                <div class="max-xl:relative pt-15 pb-28 md:pb-35 xl:pb-15 flex max-xl:flex-col justify-between items-center gap-10">
 
                     <!-- right content -->
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden lg:flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="">
                                 <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
                             </div>    
@@ -394,7 +394,7 @@
                                 </div>
                             </div>
                         </a>
-                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="">
                                 <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
                             </div>    
@@ -410,7 +410,7 @@
                                 </div>
                             </div>
                         </a>
-                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="">
                                 <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
                             </div>    
@@ -449,7 +449,6 @@
             <div class="w-10/12 mx-auto">
                 <div class="max-xl:relative pt-15 pb-28 md:pb-35 xl:pb-15 flex max-xl:flex-col justify-between items-center gap-10">
 
-                    
                     <div class="2xl:w-20/100 xl:w-30/100 w-full max-xl:-order-1 flex flex-col justify-center gap-5">
                         <h2 class="text-3xl/12 max-md:text-xl/8 font-bold select-none">نظرات مشتریان</h2>
                         <p class="text-lg/8 max-md:text-sm/6 text-gray-600">ما افتخار همکاری با کسب&#x200C;وکار های مختلف را داریم و با افتخار نظرات برخی از آنها را به شما نشان می&#x200C;دهیم.</p>
@@ -461,9 +460,8 @@
                         </a>
                     </div>
 
-                    
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                        <!-- <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
                         <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
@@ -471,7 +469,7 @@
                         </div>
                         <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>
@@ -484,15 +482,54 @@
 
                     <!-- right content -->
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="lg:w-1/3 border border-[#fafafa] hidden lg:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden lg:flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">10 اشتباه رایج سئو</h3>
+                                    <p>1405/09/21</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden lg:flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">10 اشتباه رایج سئو</h3>
+                                    <p>1405/09/21</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden lg:flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">10 اشتباه رایج سئو</h3>
+                                    <p>1405/09/21</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
                     </div>
 
                     <!-- left content -->
@@ -520,12 +557,6 @@
                     <div class="md:w-50/100 w-full flex flex-col gap-5">
                         <h2 class="text-3xl/12 max-md:text-xl/8 font-bold select-none">سوالات متداول</h2>
                         <p class="text-lg/8 max-md:text-sm/6 text-gray-600">سوالاتی که بیشتر مردم از ما پرسیده&#x200C;اند را می&#x200C;دانیم و با افتخار به شما پاسخ می&#x200C;دهیم.</p>
-                        <a href="##" class="max-md:absolute max-md:bottom-25 max-md:left-0 self-start max-sm:self-center max-md:px-2 max-md:py-1 mt-5 border-2 border-blue-600 rounded-4xl px-5 py-2 flex gap-2 text-xl text-blue-600 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-blue-600 hover:text-[#fafafa] hover:font-bold active:-translate-x-1 active:bg-blue-600 active:text-[#fafafa] active:font-bold focus:bg-blue-600 focus:text-[#fafafa] focus:font-bold md:delay-50">
-                            مشاهده همه
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 ">
-                                <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </a>
                     </div>
 
                     <!-- left-content -->
@@ -559,7 +590,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>بعد از تحویل سایت تا چه مدت پشتیبانی رایگان انجام می&#x200C;شود؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
@@ -573,7 +604,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>برای شروع همکاری چه کار باید انجام دهم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
@@ -591,7 +622,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="ww-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>تا چند بار اجازه تغییر طرح سایت را دارم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
