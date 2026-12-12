@@ -20,15 +20,15 @@
     @include('header')
     <main>
         <!-- Who-We-Are Section -->
-        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="py-10 flex justify-between items-center gap-10 max-lg:flex-col max-md:text-center">
+                <div class="py-15 flex justify-between items-center gap-10 max-lg:flex-col max-md:text-center">
 
                     <!-- top content (2xl and lower) -->
-                    <div class="lg:w-8/12 w-full flex justify-between items-center gap-5 max-md:flex-col max-lg:order-1 ">
+                    <div class="lg:w-8/12 w-full flex justify-between items-center gap-5 max-md:flex-col max-lg:order-1">
 
                         <!-- right-content -->
-                        <div class="md:w-2/12 w-full flex flex-col  max-md:flex-row justify-between gap-5 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+                        <div class="md:w-2/12 w-full flex flex-col  max-md:flex-row justify-between gap-5 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
                                 <div class="relative flex justify-center items-center bg-blue-100 sm:p-2 p-1.5 rounded-full">
@@ -43,7 +43,7 @@
                             </div>
 
                             <!-- seperator line -->
-                            <div class="h-15 border border-gray-400 max-sm:mx-1 sm:mx-7 md:hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200"></div>
+                            <div class="h-15 border border-gray-400 max-sm:mx-1 sm:mx-7 md:hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out"></div>
 
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
@@ -60,7 +60,7 @@
                             </div>
 
                             <!-- seperator line -->
-                            <div class="h-15 border border-gray-400 max-sm:mx-1 sm:mx-7 md:hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200"></div>
+                            <div class="h-15 border border-gray-400 max-sm:mx-1 sm:mx-7 md:hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out"></div>
 
                             <div class="w-full flex flex-col items-center gap-2 max-sm:gap-1 text-center">
                                 <!-- persian numerals ٠١٢٣٤٥٦٧٨٩ -->
@@ -77,10 +77,10 @@
                         </div>
 
                         <!-- seperator line -->
-                        <div class="h-80 border border-gray-400 max-md:hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200"></div>
+                        <div class="h-80 border border-gray-400 max-md:hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out"></div>
 
                         <!-- center-content -->
-                        <div class="md:w-10/12 w-full flex flex-col justify-center max-md:justify-start max-md:-order-1 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200">
+                        <div class="md:w-10/12 w-full flex flex-col justify-center max-md:justify-start max-md:-order-1 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <h2 class="mb-2 max-md:mb-1 text-3xl max-xl:text-2xl font-bold select-none max-md:text-xl">ما یک تیم خلاق، متخصص و عاشق فناوری هستیم.</h2>
                             <p class="my-2 xl:text-lg text-gray-600 max-md:text-sm">تیم برسو با هدف ارائه راهکار های نوین و حرفه&#x200C;ای در زمینه طراحی سایت، مشاوره کسب&#x200C;وکار های آنلاین و بازاریابی دیجیتال فعالیت می&#x200C;کند. ما باور داریم که هر کسب&#x200C;وکار داستان منحصر به فرد دارد و با اعتماد به تیم ما می&#x200C;تواند آن را به بهترین نسخه خودش تبدیل کند.</p>
                             <a href="##" class="max-md:hidden max-md:self-center max-md:px-2 max-md:py-1 mt-2 border-2 border-blue-600 rounded-4xl px-5 py-2 self-start flex gap-2 xl:text-xl text-lg max-md:text-sm text-blue-600 font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-blue-600 hover:text-[#fafafa] hover:font-bold active:-translate-x-1 active:bg-blue-600 active:text-[#fafafa] active:font-bold focus:bg-blue-600 focus:font-bold focus:text-[#fafafa] md:delay-50">
@@ -99,7 +99,7 @@
                     </div>
 
                     <!-- left-content -->
-                    <div class="lg:w-4/12 max-lg:min-w-1/2 max-lg:max-w-full lg:max-h-120 max-h-90 max-md:max-h-70 aspect-video relative reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-400">
+                    <div class="lg:w-4/12 max-lg:min-w-1/2 max-lg:max-w-full lg:max-h-120 max-h-90 max-md:max-h-70 aspect-video relative reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                         <video class="w-full h-full rounded-lg bg-black" controls autoplay muted loop playsinline>
                             <source src="vid/Berso-introduction.mp4" type="video/mp4">
                             Your Browser Does Not Support the Video!
@@ -118,13 +118,13 @@
         </section>
 
         <!-- Value Proposition Section -->
-        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
                 <div class="py-15 flex justify-between items-center gap-5 max-lg:flex-col max-lg:-order-1">
 
                     <!-- right content -->
-                    <div class="xl:w-55/100 lg:w-1/2 max-lg:w-full max-lg:order-2 grid xl:grid-cols-3 max-lg:grid-cols-3 max-md:grid-cols-2 lg:grid-cols-2  sm:gap-3 gap-1.5">
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                    <div class="xl:w-55/100 lg:w-1/2 max-lg:w-full max-lg:order-2 grid xl:grid-cols-3 max-lg:grid-cols-3 max-md:grid-cols-2 lg:grid-cols-2 sm:gap-3 gap-1.5">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -135,7 +135,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -146,7 +146,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -157,7 +157,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -168,7 +168,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -179,7 +179,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
+                        <div class="w-full flex justify-between items-center xl:px-4 px-2.5 xl:py-3 py-2.5 border-2 border-[#092E5A] rounded-2xl reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <div class="flex flex-col gap-1">
                                 <p class="font-bold max-md:text-xs max-sm:text-[11px] text-sm max-md:font-semibold select-none">تجربه و تخصص</p>
                                 <p class="text-[#7D8591] text-xs max-sm:text-[10px] font-medium max-xl:text-xs  select-none">تیم حرفه ای و با تجریه</p>
@@ -195,26 +195,26 @@
                     </div>
 
                     <!-- seperator line -->
-                    <div class="max-lg:order-1 max-lg:w-2/3 max-lg:h-auto h-32 border border-cyan-400 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-400"></div>
+                    <div class="max-lg:order-1 max-lg:w-2/3 max-lg:h-auto h-32 border border-cyan-400 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out"></div>
 
                     <!-- top content (xl and lower) -->
                     <div class="xl:w-45/100 lg:w-1/2 max-lg:w-full flex justify-between items-center gap-1">
                         <!-- center content -->
-                        <div class="lg:w-67/100 sm:w-80/100 max-sm:text-center flex flex-col justify-center gap-5 reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-200">
+                        <div class="lg:w-67/100 sm:w-80/100 max-sm:text-center flex flex-col justify-center gap-5 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <p class="max-xl:text-sm text-cyan-400 select-none">ارزش های پیشنهادی ما</p>
                             <h2 class="xl:text-2xl lg:text-xl max-md:text-xl/8 font-bold select-none">چرا برسو را انتخاب کنید؟</h2>
                             <p class="xl:text-sm text-xs text-gray-300">ما با ارائه خدماتی حرفه&#x200C;ای و متناسب با نیاز کسب&#x200C;وکار شما، مسیر رشد دیجیتال را ساده&#x200C;تر، سریع&#x200C;تر و مطمئن&#x200C;تر می&#x200C;کنیم.</p>
                         </div>
 
                         <!-- left content -->
-                        <img class="lg:w-33/100 sm:w-20/100 sm:block hidden reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out" src="{{asset('assets/img/value Proposition.webp')}}" alt="question mark image">
+                        <img class="lg:w-33/100 sm:w-20/100 sm:block hidden hover:scale-120 active:scale-120 hover:saturate-150 active:saturate-150 reveal translate-y-10 opacity-0 transition-all duration-600 ease-out" src="{{asset('assets/img/value Proposition.webp')}}" alt="question mark image">
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Business Idea Section -->
-        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
                 <div class="py-15 w-full max-lg:relative  flex max-lg:flex-col justify-between items-center gap-10">
 
@@ -231,32 +231,32 @@
                     </div>
 
                     <!-- left-content -->
-                    <div class="w-full 2xl:w-60/100 xl:w-70/100 lg:w-65/100 grid xl:grid-cols-2 sm:grid-cols-2 gap-7">
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-300">
+                    <div class="w-full 2xl:w-60/100 xl:w-70/100 lg:w-65/100 grid 2xl:grid-cols-3 xl:grid-cols-2 sm:grid-cols-2 gap-7">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-yellow-700 z-2 transition-all hover:bg-yellow-200 focus:bg-yellow-200 focus:outline-none hover:translate-y-2 active:translate-y-2 sm:hover:translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-yellow-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">طلا فروشی</p>
                                     <div class="flex relative justify-center items-center bg-yellow-200 p-1 rounded-lg">
-
-                                        <svg class="size-8 z-[1] fill-yellow-600" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                        <svg class="size-8 z-[1]" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
                                             <title>gold-bar</title>
                                             <path d="M11.652 19.245l-0.001-0.001-0.005-0.003zM30.671 16.098l-2.207-5.839-8.022-4.361-16.624 8.861-2.431 6.495 9.8 5.214 0.161-7.067-7.624-4.353 0.654 0.346-0.373-0.215 1.332 0.708-1.212-0.708 7.526 4.065 16.205-8.376-2.594 1.424 3.037-1.551-6.011 3.183-10.434 5.727-0.668 6.816 19.484-10.371zM11.976 17.206l-4.389-2.342 4.269 1.32 13.070-5.8-12.95 6.822z"></path>
                                         </svg>
                                         <!-- <div class="absolute bg-yellow-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
-                                    <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایتهوه فراوان هنگام فکر کردن به موضوعات مختلف نی مستمر وبسایتهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن هوه ت من</p>
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1 text-start">
+                                    <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه و چای قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-400">
-                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-[#5C4221] z-2 transition-all hover:bg-[#E7D3B4] focus:bg-[#E7D3B4] focus:outline-none hover:translate-y-2 active:translate-y-3 xl:hover:-translate-y-3 xl:hover:translate-x-0 sm:hover:-translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-[#F5EBDD] duration-250 ease-in-out sm:delay-100">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-[#5C4221] z-2 transition-all hover:bg-[#E7D3B4] focus:bg-[#E7D3B4] focus:outline-none hover:translate-y-2 active:translate-y-3 2xl:hover:-translate-y-3 2xl:hover:translate-x-0 sm:hover:-translate-x-2 sm:hover:-translate-y-2 active:shadow-none md:active:bg-[#F5EBDD] duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">کافه و رستوران</p>
                                     <div class="flex relative justify-center items-center bg-[#E7D3B4] p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <title>coffee</title>
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                                             <g id="SVGRepo_iconCarrier">
@@ -268,18 +268,19 @@
                                         <!-- <div class="absolute "></div> -->
                                     </div>
                                 </div>
-                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1 text-start">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-500">
-                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-purple-900 z-2 transition-all hover:bg-purple-200 focus:bg-purple-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:-translate-x-2 xl:hover:-translate-y-2 sm:hover:translate-x-3 active:shadow-none md:active:bg-purple-100 duration-250 ease-in-out sm:delay-100">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-purple-900 z-2 transition-all hover:bg-purple-200 focus:bg-purple-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:-translate-x-2 xl:hover:-translate-y-2 sm:hover:translate-x-3 active:shadow-none md:active:bg-purple-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">بازی های فکری</p>
                                     <div class="flex relative justify-center items-center p-1 bg-purple-200 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <title>puzzle</title>
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                                             <g id="SVGRepo_iconCarrier">
@@ -297,12 +298,13 @@
                             </a>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-600">
-                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-green-900 z-2 transition-all hover:bg-green-200 focus:bg-green-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:translate-x-2 xl:hover:translate-y-2 sm:hover:-translate-x-3 active:shadow-none md:active:bg-green-100 duration-250 ease-in-out sm:delay-100">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-green-900 z-2 transition-all hover:bg-green-200 focus:bg-green-200 focus:outline-none max-sm:hover:translate-y-2 active:translate-y-2 xl:hover:translate-x-2 xl:hover:translate-y-2 sm:hover:-translate-x-3 active:shadow-none md:active:bg-green-100 duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">معلمان</p>
                                     <div class="flex relative justify-center items-center bg-green-200 p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <title>graduation-hat</title>
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                                             <g id="SVGRepo_iconCarrier">
@@ -320,12 +322,13 @@
                             </a>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-700">
-                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-blue-900 z-2 transition-all hover:bg-blue-200 focus:bg-blue-200 focus:outline-none max-sm:hover:translate-y-2 sm:hover:translate-x-2 sm:hover:translate-y-2 xl:hover:translate-y-3 xl:hover:translate-x-0 active:translate-y-2 active:shadow-none md:active:bg-blue-100 duration-250 ease-in-out md:delay-100">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-blue-900 z-2 transition-all hover:bg-blue-200 focus:bg-blue-200 focus:outline-none max-sm:hover:translate-y-2 sm:hover:translate-x-2 sm:hover:translate-y-2 xl:hover:translate-y-3 xl:hover:translate-x-0 active:translate-y-2 active:shadow-none md:active:bg-blue-100 duration-250 ease-in-out md:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">پزشکان</p>
                                     <div class="flex relative justify-center items-center bg-blue-200 p-1 rounded-lg">
                                         <svg class="size-8 z-[1]" fill="#160F46" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <title>stethoscope</title>
                                             <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                                             <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                                             <g id="SVGRepo_iconCarrier">
@@ -335,22 +338,21 @@
                                         <!-- <div class="absolute bg-blue-200 size-10 rounded-lg"></div> -->
                                     </div>
                                 </div>
-                                <div class="sm:h-50 max-md:text-sm/5 py-2 max-sm:py-0  overflow-hidden">
+                                <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
                                     <p>پشتیبانی فنی، امنیت و بروزرسانی مستمر وبسایت به همراه چای و قهوه فراوان هنگام فکر کردن به موضوعات مختلف و خاک الک کردن و آب در هاون کوبیدن</p>
                                 </div>
                             </a>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out sm:delay-800">
-                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-5 p-4 border rounded-lg shadow-md shadow-stone-900 z-2 transition-all hover:bg-stone-200 focus:bg-stone-200 focus:outline-none hover:translate-y-2 sm:hover:-translate-x-2 active:translate-y-2 hover:translate-y-2 active:shadow-none md:active:bg-[#F0F0EE] duration-250 ease-in-out sm:delay-100">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <a href="##" class="lg:h-50 xl:h-52 md:h-55 sm:h-51 h-42 flex flex-col gap-3 p-4 border rounded-lg shadow-md shadow-stone-900 z-2 transition-all hover:bg-stone-200 focus:bg-stone-200 focus:outline-none hover:translate-y-2 sm:hover:-translate-x-2 active:translate-y-2 hover:translate-y-2 active:shadow-none md:active:bg-[#F0F0EE] duration-250 ease-in-out sm:delay-100">
                                 <div class="flex justify-between items-center">
                                     <p class="text-xl max-md:text-lg font-bold">وکلا</p>
                                     <div class="flex bg-stone-200 p-1 rounded-lg justify-center items-center">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-8 z-[1]" fill="#160F46" fill="#e3e3e3">
+                                            <title>judge-hammer</title>
                                             <path d="M4,21V19H16v2H4Zm5.65-4.85L4,10.5L6.1,8.35L11.8,14L9.65,16.15ZM16,9.8L10.35,4.1L12.5,2l5.65,5.65L16,9.8ZM20.6,20L7.55,6.95l1.4-1.4L22,18.6L20.6,20Z" />
                                         </svg>
-
                                     </div>
                                 </div>
                                 <div class="h-full max-md:text-sm sm:py-2 overflow-y-auto pl-1">
@@ -370,22 +372,60 @@
         </section>
 
         <!-- Portfolio Section -->
-        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
                 <div class="max-xl:relative py-15 flex max-xl:flex-col justify-between items-center gap-10">
 
                     <!-- right content -->
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <!-- <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-500">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-400">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="lg:w-1/3 border border-[#fafafa] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-300">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div> -->
-                        <div class=""></div>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">سایت باشگاه ورزشی</h3>
+                                    <p>طراحی سایت / سئو</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">سایت باشگاه ورزشی</h3>
+                                    <p>طراحی سایت / سئو</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="##" class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex flex-col justify-center items-center rounded-lg overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="">
+                                <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="">
+                            </div>    
+                            <div class="w-full flex justify-between items-center bg-white px-5 py-2 text-[#160F46] font-[500]">
+                                <div class="">
+                                    <h3 class="text-lg font-[600]">سایت باشگاه ورزشی</h3>
+                                    <p>طراحی سایت / سئو</p>
+                                </div>
+                                <div class="size-8 flex justify-center items-center bg-blue-200 rounded-full">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
+                                        <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
                     </div>
 
                     <!-- left content -->
@@ -393,21 +433,21 @@
                         <p class="text-xl max-md:text-sm text-cyan-400 select-none">نمونه&#x200C;کار ها</p>
                         <h2 class="text-3xl/12 max-md:text-xl/8 font-bold select-none">برخی از پروژه های موفق ما</h2>
                         <p class="text-lg/8 max-md:text-sm/6 text-gray-300">ما افتخار همکاری با کسب&#x200C;وکار های مختلف را داریم و با افتخار نمونه&#x200C;کار ها را به شما نشان می&#x200C;دهیم.</p>
-                        <div class="max-xl:absolute max-xl:bottom-25 max-xl:left-0 self-start max-sm:self-center max-md:px-2 max-md:py-1 mt-5 border-2 border-cyan-400 rounded-4xl px-5 py-2 flex gap-2 text-xl text-cyan-400 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-cyan-400 hover:text-[#160F64] hover:font-bold active:-translate-x-1 active:bg-cyan-400 active:text-[#160F64] active:font-bold focus:bg-cyan-400 focus:text-[#160F64] focus:font-bold md:delay-50">
+                        <a href="##" class="max-xl:absolute max-xl:bottom-25 max-xl:left-0 self-start max-sm:self-center max-md:px-2 max-md:py-1 mt-5 border-2 border-cyan-400 rounded-4xl px-5 py-2 flex gap-2 text-xl text-cyan-400 max-md:text-sm font-medium transition-all duration-300 hover:-translate-x-1 hover:bg-cyan-400 hover:text-[#160F64] hover:font-bold active:-translate-x-1 active:bg-cyan-400 active:text-[#160F64] active:font-bold focus:bg-cyan-400 focus:text-[#160F64] focus:font-bold md:delay-50">
                             مشاهده همه
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" class="w-4 max-md:w-3">
                                 <path fill-rule="evenodd" d="M11.03 3.97a.75.75 0 0 1 0 1.06l-6.22 6.22H21a.75.75 0 0 1 0 1.5H4.81l6.22 6.22a.75.75 0 1 1-1.06 1.06l-7.5-7.5a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
                             </svg>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Review Section -->
-        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="max-xl:relative pt-25 pb-38 md:pb-45 xl:pb-25 flex max-xl:flex-col justify-between items-center gap-10">
+                <div class="max-xl:relative pt-15 pb-28 md:pb-35 xl:pb-15 flex max-xl:flex-col justify-between items-center gap-10">
 
                     
                     <div class="2xl:w-20/100 xl:w-30/100 w-full max-xl:-order-1 flex flex-col justify-center gap-5">
@@ -423,13 +463,13 @@
 
                     
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-300">
+                        <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-400">
+                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-500">
+                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
                     </div>
@@ -438,19 +478,19 @@
         </section>
 
         <!-- Article Section -->
-        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="max-xl:relative pt-25 pb-38 md:pb-45 xl:pb-25 flex max-xl:flex-col justify-between items-center gap-10">
+                <div class="max-xl:relative pt-15 pb-28 md:pb-35 xl:pb-15 flex max-xl:flex-col justify-between items-center gap-10">
 
                     <!-- right content -->
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-500">
+                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-400">
+                        <div class="sm:w-1/2 lg:w-1/3 border border-[#fafafa] hidden sm:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
-                        <div class="lg:w-1/3 border border-[#fafafa] hidden lg:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out delay-300">
+                        <div class="lg:w-1/3 border border-[#fafafa] hidden lg:flex justify-center items-center rounded-lg rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
                             <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
                         </div>
                     </div>
@@ -472,9 +512,9 @@
         </section>
 
         <!-- FAQ Section -->
-        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out">
+        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
-                <div class="max-md:relative pt-25 pb-38 md:pb-25 flex max-md:flex-col justify-between items-center gap-10">
+                <div class="max-md:relative pt-15 pb-28 md:pb-15 flex max-md:flex-col justify-between items-center gap-10">
 
                     <!-- right content -->
                     <div class="md:w-50/100 w-full flex flex-col gap-5">
@@ -490,9 +530,9 @@
 
                     <!-- left-content -->
                     <div class="md:w-50/100 w-full flex flex-col gap-5">
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-300">
-                            <div class="w-full flex max-h-18 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-18 max-md:text-base/6 max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 max-md:text-base/6 max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
                                     <p>هزینه طراحی سایت چقدر است؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -504,9 +544,9 @@
                             </div>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-400">
-                            <div class="w-full flex max-h-18 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-18 max-md:text-base/6 max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 max-md:text-base/6 max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
                                     <p>مدت زمان تحویل پروژه چقدر است؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -518,9 +558,9 @@
                             </div>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-500">
-                            <div class="w-full flex max-h-18 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-18 p-5 flex justify-between items-center gap-5 select-none">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>بعد از تحویل سایت تا چه مدت پشتیبانی رایگان انجام می&#x200C;شود؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -532,9 +572,9 @@
                             </div>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-600">
-                            <div class="w-full flex max-h-18 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-18 p-5 flex justify-between items-center gap-5 select-none">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>برای شروع همکاری چه کار باید انجام دهم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -550,9 +590,9 @@
                             </div>
                         </div>
 
-                        <div class="reveal translate-y-10 opacity-0 transition-all duration-1000 ease-out md:delay-700">
-                            <div class="w-full flex max-h-18 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-18 p-5 flex justify-between items-center gap-5 select-none">
+                        <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
+                            <div class="w-full flex max-h-15 max-md:text-base/6 max-md:font-semibold overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none">
                                     <p>تا چند بار اجازه تغییر طرح سایت را دارم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -569,7 +609,7 @@
         </section>
     </main>
 
-    <footer class="relative w-full flex justify-center text-[#fafafa]">
+    <footer class="relative w-full flex justify-center text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
         <div class="absolute w-full h-[100%] bottom-0 bg-black/50 "></div>
         <img src="{{asset('assets/img/main_footer.jpg')}}" alt="footer-background" class="h-full w-full object-cover sm:hidden xl:block hidden ">
         <img src="{{asset('assets/img/mobile_footer_back.jpg')}}" alt="footer-background-mobile" class="h-full w-full object-cover hidden max-sm:block">

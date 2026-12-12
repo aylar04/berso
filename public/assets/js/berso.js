@@ -265,9 +265,8 @@
 
 
 
-    
-
-    // Fade-Up Effect When Scrolling
+//Sobhan  
+// Fade-Up Effect When Scrolling
 const observer = new IntersectionObserver(
     (entries) => {
         entries.forEach((entry) => {
