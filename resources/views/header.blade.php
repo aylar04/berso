@@ -201,370 +201,377 @@
         </div>
     </header> -->
 
-    <header class="relative h-[calc(100dvh)] md:h-dvh w-full flex justify-center">
-        <div class="absolute w-full h-[100%] top-0 right-0 bg-black/40 "></div>
-        <img src="{{asset('assets/img/hero (1).webp')}}" class="h-full w-full object-cover" alt="hero-background">
-        <div class="absolute top-0 w-10/12 h-[98%] flex flex-col justify-between">
-            <div class="h-[90%]">
-                <nav class="lg:grid lg:grid-cols-3 md:grid md:grid-cols-3 flex justify-between items-center">
-                    <button class="hidden max-sm:block" onclick="hamberger_menu_items('click')">
-                        <svg class="size-6" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006eff"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill="#000000" fill-rule="evenodd" d="M19 4a1 1 0 01-1 1H2a1 1 0 010-2h16a1 1 0 011 1zm0 6a1 1 0 01-1 1H2a1 1 0 110-2h16a1 1 0 011 1zm-1 7a1 1 0 100-2H2a1 1 0 100 2h16z"></path> </g>
-                        </svg>
-                    </button>
-                    @if(Auth::check())
-                    <div class="max-sm:hidden">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-5 fill-white">
-                            <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/>
-                        </svg>
-                    </div>
-                    @else
-                    <div class="max-sm:hidden">
-                        <div class="bg-linear-to-r from-blue-800 to-blue-700 lg:px-4 px-1 lg:py-1.5 py-1 rounded-[20px] text-white flex items-center justify-evenly gap-2  lg:w-32 w-25">
+<header class="relative h-[calc(100dvh)] md:h-dvh w-full flex justify-center">
+    <div class="absolute w-full h-[100%] top-0 right-0 bg-black/40 "></div>
+    <img src="{{asset('assets/img/hero (1).webp')}}" class="h-full w-full object-cover" alt="hero-background">
+    <div class="absolute top-0 w-10/12 h-[98%] flex flex-col justify-between">
+        <div class="h-[90%]">
+            <nav class="lg:grid lg:grid-cols-3 md:grid md:grid-cols-3 flex justify-between items-center">
+                <button class="hidden max-sm:block" onclick="hamberger_menu_items('click')">
+                    <svg class="size-6" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006eff">
+                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                        <g id="SVGRepo_iconCarrier">
+                            <path fill="#000000" fill-rule="evenodd" d="M19 4a1 1 0 01-1 1H2a1 1 0 010-2h16a1 1 0 011 1zm0 6a1 1 0 01-1 1H2a1 1 0 110-2h16a1 1 0 011 1zm-1 7a1 1 0 100-2H2a1 1 0 100 2h16z"></path>
+                        </g>
+                    </svg>
+                </button>
+                @if(Auth::check())
+                <div class="max-sm:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-5 fill-white">
+                        <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z" />
+                    </svg>
+                </div>
+                @else
+                <div class="max-sm:hidden">
+                    <div class="bg-linear-to-r from-blue-800 to-blue-700 lg:px-4 px-1 lg:py-1.5 py-1 rounded-[20px] text-white flex items-center justify-evenly gap-2  lg:w-32 w-25">
                         <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="lg:size-5  size-3.5 fill-white">
                             <path d="M440.6 273.4c4.7-4.5 7.4-10.8 7.4-17.4s-2.7-12.8-7.4-17.4l-176-168c-9.6-9.2-24.8-8.8-33.9 .8s-8.8 24.8 .8 33.9L364.1 232 24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l340.1 0L231.4 406.6c-9.6 9.2-9.9 24.3-.8 33.9s24.3 9.9 33.9 .8l176-168z"/>
                         </svg> -->
-                            <span class="lg:text-[16px] text-[12px] cursor-pointer" onclick="login('open')">ورود / ثبت نام</span>
-                        </div>
+                        <span class="lg:text-[16px] text-[12px] cursor-pointer" onclick="login('open')">ورود / ثبت نام</span>
                     </div>
-                    @endif
-                    <div class="flex gap-20 text-white">
-                        
-                        <ul class="lg:flex lg:gap-12 md:gap-10 justify-center md:flex hidden items-center md:w-[100%]">
-                            <li>
-                                <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500"href="">خدمات</a>
-                            </li>
-                            <li>
-                                <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">نمونه‌کارها</a>
-                            </li>
-                            <li>
-                                <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">درباره‌ ما</a>
-                            </li>
-                            <li>
-                                <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">تماس‌ با ما</a>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="w-full flex justify-between">
-                        <div class="lg:w-39 md:w-30"></div>
-                        <div class="lg:w-28 md:w-24 w-24 "><img src="{{asset('assets/img/Logo.jpg')}}" alt="berso-logo" class="w-[100%] object-cover"></div>
-                    </div>
-                </nav>
-                <div class="max-sm:flex flex-col justify-between h-[93%] max-sm:mt-10 max-sm:justify-start max-sm:gap-10">
-                    <div class="max-sm:flex max-sm:flex-col max-sm:gap-3">
-                        <div class="flex justify-center items-center">
-                            <p class="flex bg-blue-700 lg:px-2 max-sm:text-[10px] md:px-2 px-1 py-1 lg:text-[14px] md:text-[11px] text-[10px] font-bold md:font-medium rounded-[30px] text-white lg:mt-4 mt-1">
-                                <!-- <svg class="lg:w-5 w-3.5 lg:h-5 h-3.5 text-white ml-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                </div>
+                @endif
+                <div class="flex gap-20 text-white">
+
+                    <ul class="lg:flex lg:gap-12 md:gap-10 justify-center md:flex hidden items-center md:w-[100%]">
+                        <li>
+                            <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">خدمات</a>
+                        </li>
+                        <li>
+                            <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">نمونه‌کارها</a>
+                        </li>
+                        <li>
+                            <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">درباره‌ ما</a>
+                        </li>
+                        <li>
+                            <a class="text-nowrap lg:font-bold md:text-[14px] lg:text-[18px] transition-all duration-300 hover:text-blue-500" href="">تماس‌ با ما</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full flex justify-between">
+                    <div class="lg:w-39 md:w-30"></div>
+                    <div class="lg:w-28 md:w-24 w-24 "><img src="{{asset('assets/img/Logo.jpg')}}" alt="berso-logo" class="w-[100%] object-cover"></div>
+                </div>
+            </nav>
+            <div class="max-sm:flex flex-col justify-between h-[93%] max-sm:mt-10 max-sm:justify-start max-sm:gap-10">
+                <div class="max-sm:flex max-sm:flex-col max-sm:gap-3">
+                    <div class="flex justify-center items-center">
+                        <p class="flex bg-blue-700 lg:px-2 max-sm:text-[10px] md:px-2 px-1 py-1 lg:text-[14px] md:text-[11px] text-[10px] font-bold md:font-medium rounded-[30px] text-white lg:mt-4 mt-1">
+                            <!-- <svg class="lg:w-5 w-3.5 lg:h-5 h-3.5 text-white ml-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
                                     <path fill-rule="evenodd" d="M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10S2 17.523 2 12Zm13.707-1.293a1 1 0 0 0-1.414-1.414L11 12.586l-1.793-1.793a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd"/>
                                 </svg> -->
-                                تیم طراحی‌سایت و مشاوره کسب‌و‌کار دیجیتال 
-                            </p>
-                        </div>
-                        <div class="flex justify-center lg:mt-4 md:mt-4 mt-3">
-                            <h1 class="lg:text-[40px] md:text-[30px] max-sm:text-[18px] max-[360px]:text-[10px] text-[20px] text-center font-[700] text-white">
-                            <span class="text-white">سایت، نقطه شروع </span><span class="text-blue-500">رشد کسب‌وکار </span>توست. 
-                            </h1>
-                        </div>
-                        <div class="flex justify-center lg:mt-2 md:mt-2 mt-1">
-                            <p class="text-center text-white lg:text-[15px] md:text-[12px] text-[11px] leading-[2] ">ما در برسو برای هرکسب‌وکار، یک مسیر و تجربه متفاوت طراحی می‌کنیم؛<br>
-                                از شناخت نیاز‌های برند ، تا طراحی و توسعه یک سایت حرفه‌ای و هدفمند.</p>
-                        </div>
-                    </div>    
-                    <div class="max-sm:mt-0 max-sm:pt-0">
-                        <div class="flex max-[360px]:flex-col justify-center gap-2 mt-5 max-sm:mt-0">
-                            <div>
-                                <a href="" class="text-white sm:px-6 px-3 py-1 max-sm:py-3 bg-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] transition-all duration-300 hover:scale-110">
-                                    <svg class="w-5 h-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/>
-                                    </svg>
+                            تیم طراحی‌سایت و مشاوره کسب‌و‌کار دیجیتال
+                        </p>
+                    </div>
+                    <div class="flex justify-center lg:mt-4 md:mt-4 mt-3">
+                        <h1 class="lg:text-[40px] md:text-[30px] max-sm:text-[18px] max-[360px]:text-[10px] text-[20px] text-center font-[700] text-white">
+                            <span class="text-white">سایت، نقطه شروع </span><span class="text-blue-500">رشد کسب‌وکار </span>توست.
+                        </h1>
+                    </div>
+                    <div class="flex justify-center lg:mt-2 md:mt-2 mt-1">
+                        <p class="text-center text-white lg:text-[15px] md:text-[12px] text-[11px] leading-[2] ">ما در برسو برای هرکسب‌وکار، یک مسیر و تجربه متفاوت طراحی می‌کنیم؛<br>
+                            از شناخت نیاز‌های برند ، تا طراحی و توسعه یک سایت حرفه‌ای و هدفمند.</p>
+                    </div>
+                </div>
+                <div class="max-sm:mt-0 max-sm:pt-0">
+                    <div class="flex max-[360px]:flex-col justify-center gap-2 mt-5 max-sm:mt-0">
+                        <div>
+                            <a href="" class="text-white sm:px-6 px-3 py-1 max-sm:py-3 bg-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] transition-all duration-300 hover:scale-110">
+                                <svg class="w-5 h-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
+                                </svg>
 
-                                    شروع یک پروژه
-                                </a>
-                            </div>
-                            <div>
-                                <a href="" class="text-white px-4 py-1 max-sm:py-3 border border-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] lg:bg-linear-to-r transition-all duration-300 hover:scale-110">مشاهده نمونه‌کار‌ها
-                                    <svg class="w-5 h-5 text-gray-800 dark:text-white max-[360px]:-order-1 max-[360px]:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l4-4m-4 4 4 4"/>
-                                    </svg>
-                                </a>
-                            </div>
+                                شروع یک پروژه
+                            </a>
+                        </div>
+                        <div>
+                            <a href="" class="text-white px-4 py-1 max-sm:py-3 border border-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] lg:bg-linear-to-r transition-all duration-300 hover:scale-110">مشاهده نمونه‌کار‌ها
+                                <svg class="w-5 h-5 text-gray-800 dark:text-white max-[360px]:-order-1 max-[360px]:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l4-4m-4 4 4 4" />
+                                </svg>
+                            </a>
                         </div>
                     </div>
-                </div>    
-                <div class="absolute lg:top-[30%] top-[31%] left-[1%] text-blue-300 -rotate-12 lg:text-[12px] text-[8px] tracking-[2px] opacity-[0.8] text-end lg:flex lg:flex-col md:flex md:flex-col md: hidden transition-all duration-300 hover:scale-[1.2] hover:saturate-[200%] hover:rotate-10 animate_arrow hover:cursor-pointer">
-                    <p>فراتر از یک سایت...<br>یک تجربه دیجیتال</p>
-                    <div class="lg:w-25 lg:h-25 w-12 h-12"><img src="{{asset('assets/img/bluearrow.png')}}" class="w-full" alt=""></div>
-                </div>
-                <div class="absolute text-white lg:top-[46%] md:top-[35%] right-[0.5%] text-blue-300 -rotate-3 lg:text-[12px] md:text-[10px] hidden md:block lg:block hover:cursor-pointer">
-                    <ul class="flex flex-col gap-3 text-blue-300 opacity-[0.8]">
-                        <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
-                            <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/>
-                            </svg>
-                            طراحی اختصاصی
-                        </li>
-                        <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
-                            <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/>
-                            </svg>
-                            تکنولوژی روز
-                        </li>
-                        <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
-                            <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/>
-                            </svg>
-                            تیم حرفه‌ای
-                        </li>
-                    </ul>
-                </div>
-                <div class="absolute lg:top-[21%] top-[11%] right-[0%] lg:w-26 group xl:w-30 xl:h-30 w-19 lg:h-26 h-19 -rotate-5 hidden md:block lg:block">
-                    <img src="{{asset('assets/img/+10.png')}}" alt="" class="w-full transition-all duration-300 group-hover:scale-[1.2] group-hover:saturate-[200%] group-hover:rotate-10 animate-pic">
                 </div>
             </div>
-            <div class="lg:grid hidden md:grid lg:grid-cols-5 grid-cols-5 justify-center lg:gap-10 gap-10 w-full mx-auto pb-3">
-                <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-300 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
-                    <div>
-                        <svg class="lg:size-7 size-5 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"  fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4.5V19a1 1 0 0 0 1 1h15M7 14l4-4 4 4 5-5m0 0h-3.207M20 9v3.207"/>
+            <div class="absolute lg:top-[30%] top-[31%] left-[1%] text-blue-300 -rotate-12 lg:text-[12px] text-[8px] tracking-[2px] opacity-[0.8] text-end lg:flex lg:flex-col md:flex md:flex-col md: hidden transition-all duration-300 hover:scale-[1.2] hover:saturate-[200%] hover:rotate-10 animate_arrow hover:cursor-pointer">
+                <p>فراتر از یک سایت...<br>یک تجربه دیجیتال</p>
+                <div class="lg:w-25 lg:h-25 w-12 h-12"><img src="{{asset('assets/img/bluearrow.png')}}" class="w-full" alt=""></div>
+            </div>
+            <div class="absolute text-white lg:top-[46%] md:top-[35%] right-[0.5%] text-blue-300 -rotate-3 lg:text-[12px] md:text-[10px] hidden md:block lg:block hover:cursor-pointer">
+                <ul class="flex flex-col gap-3 text-blue-300 opacity-[0.8]">
+                    <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
+                        <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5" />
                         </svg>
-
-                    </div>
-                    <div class="flex flex-col justify-center items-center">
-                        <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">مشاوره دیجیتال</span>
-                        <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">مسیر رشد ِتصمیم‌های بهتر</p>
-                    </div>
-                </div>
-                <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
-                    <div>
-                        <svg class="lg:size-8 size-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="m8 8-4 4 4 4m8 0 4-4-4-4m-2-3-4 14"/>
+                        طراحی اختصاصی
+                    </li>
+                    <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
+                        <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5" />
                         </svg>
-
-                    </div>
-                    <div class="flex flex-col justify-center items-center">
-                        <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">توسعه و برنامه نویسی</span>
-                        <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تکنولوژی،امنیت،پایداری</p>
-                    </div>
-                </div>
-                <div class="lg:flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
-                    <div class="flex justify-center">
-                        <svg class="lg:size-7 size-5 text-white " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5.35709 16V5.78571c0-.43393.34822-.78571.77777-.78571H18.5793c.4296 0 .7778.35178.7778.78571V16M5.35709 16h-1c-.55229 0-1 .4477-1 1v1c0 .5523.44771 1 1 1H20.3571c.5523 0 1-.4477 1-1v-1c0-.5523-.4477-1-1-1h-1M5.35709 16H19.3571M9.35709 8l2.62501 2.5L9.35709 13m4.00001 0h2"/>
+                        تکنولوژی روز
+                    </li>
+                    <li class="flex items-center gap-1 hover:transaition-all hover:duration-300 hover:-translate-x-1">
+                        <svg class="w-3 h-3 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5" />
                         </svg>
-
-                    </div>
-                    <div class="flex flex-col justify-center items-center">
-                        <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی‌سایت</span>
-                        <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">زیبایی،سرعت،عملکرد</p>
-                    </div>
-                </div>
-                <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
-                    <div>
-                        <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                            <path fill-rule="evenodd" d="M8.649 2.577A10.004 10.004 0 0 1 20.344 6.49a9.995 9.995 0 0 1 1.2 8.486l-.004.01-.005.015a2.958 2.958 0 0 1-2.836 2.001h-2.69a1.037 1.037 0 0 0-.95.68c-.047.13-.068.27-.06.409v.916A3.01 3.01 0 0 1 11.96 22a9.626 9.626 0 0 1-4.195-1l.009.005-.018-.009.01.004a10.1 10.1 0 0 1-5.716-7.996l-.001-.012a9.992 9.992 0 0 1 6.6-10.415Zm3.35 3.429a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2H12ZM8.53 7.518a1 1 0 0 0 0 2h.01a1 1 0 1 0 0-2h-.01Zm6.968 0a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2h-.01ZM6.99 11.004a1 1 0 1 0 0 2H7a1 1 0 1 0 0-2h-.01Z" clip-rule="evenodd"/>
-                        </svg>
-                    </div>
-                    <div  class="flex flex-col justify-center items-center">
-                        <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی ux/ui</span>
-                        <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تجربه کاربری هدفمند و جذاب</p>
-                    </div>
-                </div>
-                <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm shadow-lg shadow-blue-500/50 inset-shadow-blue-500 pt-1 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
-                    <div>
-                        <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/>
-                        </svg>
-                    </div>
-                    <div class="flex flex-col justify-center items-center">
-                        <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">تحلیل کسب‌و‌کار</span>
-                        <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">شناخت دقیق نیازها و فرصت‌ها</p>
-                    </div>
-                </div>
+                        تیم حرفه‌ای
+                    </li>
+                </ul>
+            </div>
+            <div class="absolute lg:top-[21%] top-[11%] right-[0%] lg:w-26 group xl:w-30 xl:h-30 w-19 lg:h-26 h-19 -rotate-5 hidden md:block lg:block">
+                <img src="{{asset('assets/img/+10.png')}}" alt="" class="w-full transition-all duration-300 group-hover:scale-[1.2] group-hover:saturate-[200%] group-hover:rotate-10 animate-pic">
             </div>
         </div>
-         <div class="w-full h-dvh fixed bg-black/50 top-0 right-0 invisible opacity-0 lg:hidden transaition-all duration-300 z-50" id="black_background">
-            <div class="w-2/3 h-full bg-white p-5 translate-x-full transaition-all duration-300 z-50" id="menu_screen">
-                <div class="flex justify-between items-center">
-                    <div>
-                        <div class="w-22 items-center">
-                            <img src="{{asset('assets/img/Logo.jpg')}}" alt="" class="w-full object-cover items-center">
-                        </div>
-                    </div>
-                    <button class="w-5 h-5" onclick="hamberger_menu_items('close')">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-6 fill-black cursor-pointer transition-all duration-400 hover:rotate-180 items-center " onclick="login('clos')">
-                            <path d="M324.5 411.1c6.2 6.2 16.4 6.2 22.6 0s6.2-16.4 0-22.6L214.6 256 347.1 123.5c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L192 233.4 59.5 100.9c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6L169.4 256 36.9 388.5c-6.2 6.2-6.2 16.4 0 22.6s16.4 6.2 22.6 0L192 278.6 324.5 411.1z"/>
-                        </svg>
-                    </button>
+        <div class="lg:grid hidden md:grid lg:grid-cols-5 grid-cols-5 justify-center lg:gap-10 gap-10 w-full mx-auto pb-3">
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-300 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+                <div>
+                    <svg class="lg:size-7 size-5 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4.5V19a1 1 0 0 0 1 1h15M7 14l4-4 4 4 5-5m0 0h-3.207M20 9v3.207" />
+                    </svg>
+
                 </div>
-                <div class="mt-6">
-                    <ul class="flex flex-col gap-8">
-                        <li class="flex items-center gap-2">
-                            <svg class="size-8 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                <path fill-rule="evenodd" d="M11.293 3.293a1 1 0 0 1 1.414 0l6 6 2 2a1 1 0 0 1-1.414 1.414L19 12.414V19a2 2 0 0 1-2 2h-3a1 1 0 0 1-1-1v-3h-2v3a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2v-6.586l-.293.293a1 1 0 0 1-1.414-1.414l2-2 6-6Z" clip-rule="evenodd"/>
-                            </svg>
-                            <a href="#" class="max-sm:text-[18px]">صفحه اصلی</a>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <svg class="size-8 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
-                                <path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7 3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1V9a5 5 0 1 1 10 0v7.083A2.919 2.919 0 0 1 14.083 19H14a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2h1a2 2 0 0 0 1.732-1h.351a4.917 4.917 0 0 0 4.83-4H19a3 3 0 0 0 3-3v-2a3 3 0 0 0-3-3 7 7 0 0 0-7-7Zm1.45 3.275a4 4 0 0 0-4.352.976 1 1 0 0 0 1.452 1.376 2.001 2.001 0 0 1 2.836-.067 1 1 0 1 0 1.386-1.442 4 4 0 0 0-1.321-.843Z" clip-rule="evenodd"/>
-                            </svg>
-                            <a href="#services" class="max-sm:text-[18px]">خدمات</a>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <svg class="size-8 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 4h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3m0 3h6m-6 7 2 2 4-4m-5-9v4h4V3h-4Z"/>
-                            </svg>
-
-                            <a href="#portfolio" class="max-sm:text-[18px]">نمونه‌کارها</a>
-                        </li>
-                        <li class="flex items-center gap-2" >
-                            <svg class="size-8 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                <path fill-rule="evenodd" d="M12 6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm-1.5 8a4 4 0 0 0-4 4 2 2 0 0 0 2 2h7a2 2 0 0 0 2-2 4 4 0 0 0-4-4h-3Zm6.82-3.096a5.51 5.51 0 0 0-2.797-6.293 3.5 3.5 0 1 1 2.796 6.292ZM19.5 18h.5a2 2 0 0 0 2-2 4 4 0 0 0-4-4h-1.1a5.503 5.503 0 0 1-.471.762A5.998 5.998 0 0 1 19.5 18ZM4 7.5a3.5 3.5 0 0 1 5.477-2.889 5.5 5.5 0 0 0-2.796 6.293A3.501 3.501 0 0 1 4 7.5ZM7.1 12H6a4 4 0 0 0-4 4 2 2 0 0 0 2 2h.5a5.998 5.998 0 0 1 3.071-5.238A5.505 5.505 0 0 1 7.1 12Z" clip-rule="evenodd"/>
-                            </svg>
-
-                            <a href="#about" class="max-sm:text-[18px]">درباره ما</a>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <svg class="size-8 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M7.978 4a2.553 2.553 0 0 0-1.926.877C4.233 6.7 3.699 8.751 4.153 10.814c.44 1.995 1.778 3.893 3.456 5.572 1.68 1.679 3.577 3.018 5.57 3.459 2.062.456 4.115-.073 5.94-1.885a2.556 2.556 0 0 0 .001-3.861l-1.21-1.21a2.689 2.689 0 0 0-3.802 0l-.617.618a.806.806 0 0 1-1.14 0l-1.854-1.855a.807.807 0 0 1 0-1.14l.618-.62a2.692 2.692 0 0 0 0-3.803l-1.21-1.211A2.555 2.555 0 0 0 7.978 4Z"/>
-                            </svg>
-
-                            <a href="#contact" class="max-sm:text-[18px]">تماس با ما</a>
-                        </li>
-                    </ul>
-                </div>
-                <hr class="mt-8 w-8/12 mx-auto text-gray-200">
-                <div class="flex flex-col gap-6">
-                    <div onclick="login('open')" class="flex items-center justify-center gap-4 mt-7 px-4 py-2 bg-blue-700 rounded-[20px] text-white cursor-pointer">
-                        <div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="lg:size-5  size-3.5 fill-white">
-                                <path d="M440.6 273.4c4.7-4.5 7.4-10.8 7.4-17.4s-2.7-12.8-7.4-17.4l-176-168c-9.6-9.2-24.8-8.8-33.9 .8s-8.8 24.8 .8 33.9L364.1 232 24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l340.1 0L231.4 406.6c-9.6 9.2-9.9 24.3-.8 33.9s24.3 9.9 33.9 .8l176-168z"/>
-                            </svg>
-                        </div>
-                        <div><div>ثبت نام </div></div>
-                    </div>
-                    <div class="flex justify-center">
-                        <p class="flex text-center font-medium text-[16px] w-[65%]">با ما،ایده‌های دیجیتال خود را به واقعیت تبدیل کنید.</p>
-                    </div>
-                    <div class="w-full h-10 flex justify-center items-center gap-10">
-                        <div class="w-5 h-5 items-center mb-2 ml-2">
-                            <a href="" class="items-center">
-                                <svg class="size-12 items-center fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 24 24">
-                                    <path fill-rule="evenodd" d="M21.7 8.037a4.26 4.26 0 0 0-.789-1.964 2.84 2.84 0 0 0-1.984-.839c-2.767-.2-6.926-.2-6.926-.2s-4.157 0-6.928.2a2.836 2.836 0 0 0-1.983.839 4.225 4.225 0 0 0-.79 1.965 30.146 30.146 0 0 0-.2 3.206v1.5a30.12 30.12 0 0 0 .2 3.206c.094.712.364 1.39.784 1.972.604.536 1.38.837 2.187.848 1.583.151 6.731.2 6.731.2s4.161 0 6.928-.2a2.844 2.844 0 0 0 1.985-.84 4.27 4.27 0 0 0 .787-1.965 30.12 30.12 0 0 0 .2-3.206v-1.516a30.672 30.672 0 0 0-.202-3.206Zm-11.692 6.554v-5.62l5.4 2.819-5.4 2.801Z" clip-rule="evenodd"/>
-                                </svg>
-
-                            </a>
-                        </div>
-                        <div class="w-5 h-5 items-center">
-                            <a href="" class="items-center" >
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512 " class="size-9 fill-blue-900 items-center">
-                                    <path d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z"/>
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="w-5 h-5 items-center">
-                            <a href="" class="items-center">
-                                <svg class="size-10 text-blue-900 items-center" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                                    <path fill="currentColor" fill-rule="evenodd" d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z" clip-rule="evenodd"/>
-                                </svg>
-                            </a>
-                            
-                        </div>
-                    </div>
+                <div class="flex flex-col justify-center items-center">
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">مشاوره دیجیتال</span>
+                    <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">مسیر رشد ِتصمیم‌های بهتر</p>
                 </div>
             </div>
-            <div class="h-dvh fixed bg-black/50 top-0 left-0 w-1/3" onclick="hamberger_menu_items('close')"></div>
-         </div>  
-    </header>
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+                <div>
+                    <svg class="lg:size-8 size-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="m8 8-4 4 4 4m8 0 4-4-4-4m-2-3-4 14" />
+                    </svg>
 
-    <div class="fixed top-0 w-full h-dvh flex right-0 justify-center invisible opacity-0 items-center transition-all duration-300 z-5" id="loginpupop">
-        <div class="w-full h-full bg-black/50" onclick="login('clos')"></div>
-        <div class="absolute w-11/12 md:w-6/12 lg:w-4/12  bg-white rounded-sm flex flex-col gap-2 p-5">
-            <div class="flex justify-end">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-5 fill-black cursor-pointer transition-all duration-400 hover:rotate-180" onclick="login('clos')">
-                    <path d="M324.5 411.1c6.2 6.2 16.4 6.2 22.6 0s6.2-16.4 0-22.6L214.6 256 347.1 123.5c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L192 233.4 59.5 100.9c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6L169.4 256 36.9 388.5c-6.2 6.2-6.2 16.4 0 22.6s16.4 6.2 22.6 0L192 278.6 324.5 411.1z"/>
-                </svg>
-            </div>
-            <div class="w-full flex flex-col items-center sm:justify-between justify-between gap-0">
-                <div class="w-1/3 flex items-center justify-center">
-                    <img src="{{asset('storage/home/logo.webp')}}" alt="" class="min-w-40 max-w-40">
                 </div>
-                <form action="{{ route('User.LoginUser') }}" method="POST" id="logInForm" class="w-full mx-auto flex items-center flex-col sm:gap-3 gap-2 rounded-sm sm:p-6 px-4 sm:mt-2">
-                    @csrf
-                    <h1 class="text-xl font-bold">ورود</h1>
-                    <input class="w-full rounded-sm bg-gray-300 p-3 outline-gray-400" name="phoneNumber" type="text" placeholder="شماره تلفن"
-                        id="phoneNumberlogin">
-                    <div id="phoneNumberSection"></div>
+                <div class="flex flex-col justify-center items-center">
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">توسعه و برنامه نویسی</span>
+                    <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تکنولوژی،امنیت،پایداری</p>
+                </div>
+            </div>
+            <div class="lg:flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+                <div class="flex justify-center">
+                    <svg class="lg:size-7 size-5 text-white " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5.35709 16V5.78571c0-.43393.34822-.78571.77777-.78571H18.5793c.4296 0 .7778.35178.7778.78571V16M5.35709 16h-1c-.55229 0-1 .4477-1 1v1c0 .5523.44771 1 1 1H20.3571c.5523 0 1-.4477 1-1v-1c0-.5523-.4477-1-1-1h-1M5.35709 16H19.3571M9.35709 8l2.62501 2.5L9.35709 13m4.00001 0h2" />
+                    </svg>
 
-                    <input class="w-full rounded-sm bg-gray-300 p-3 hidden outline-gray-400" name="password" type="password"
-                        placeholder="رمز عبور" id="passwordlogin">
-                    <div id="passwordSection"></div>
-
-                    <div class="w-full flex gap-2 justify-between" id="codeBox">
-                        <input class="bg-gray-300 p-3 w-8/12 rounded-sm outline-gray-400" name="code" type="text" placeholder="کد"
-                            id="codelogin">
-                        <button type="button" onclick="sendCodelogin(this)"
-                            class="bg-blue-700 min-w-3/10 max-w-4/10 text-center text-white flex items-center rounded-sm justify-center">ارسال
-                            کد</button>
-                    </div>
-                    <div class="flex justify-between w-full mt-2">
-                        <div class="flex gap-2 items-center">
-                            <button type="button" class=" p-3 rounded-sm bg-blue-600 text-white text-center cursor-pointer" onclick="loginCode(event)"
-                                id="submitBtn">ورود
-                            </button>
-                            <div class="w-9/12 flex flex-col items-center gap-3 p-2">
-                                <span class="text-lg cursor-pointer" onclick="change('signup')">ثبت نام!</span>
-                            </div>
-                        </div>
-                        <div class="flex gap-5 justify-between mt-4">
-                            <div class="cursor-pointer hover:text-blue-500" onclick="loginWithPass(this)">ورود با پسورد</div>
-                        </div>
-                    </div>
-                </form>
-                <form action="{{ route('User.createSignup') }}" method="POST" id="signupForm" class="w-full mx-auto invisible opacity-0 flex items-center flex-col absolute sm:gap-3 gap-2 rounded-3xl sm:p-6 px-4 sm:mt-2">
-                    @csrf
-                    @if(session('message'))
-                        <script>
-                            link = "{{ url('/') }}/";
-                            alert(@json(session('message')));
-                            location.assign(link + 'login')
-                        </script>
-                    @endif
-                    <h1 class="text-2xl font-bold">ثبت نام</h1>
-                    <input class="w-full rounded-sm bg-gray-300 p-3" name="phoneNumber" type="text" placeholder="شماره تلفن"
-                        id="phoneNumber" value="{{ old("phoneNumber") }}">
-                    <div id="phoneNumberSection"></div>
-                    <!-- @error("phoneNumber")
-                        <div class="text-red-500">{{ $message }}</div>
-                    @enderror -->
-                    <input class="w-full rounded-sm bg-gray-300 p-3" name="password" type="password" placeholder="رمز عبور"
-                        id="password" value="{{ old("password") }}">
-                    <div id="passwordSection"></div>
-
-                    <div class="w-full flex gap-2 justify-between">
-                        <input class="bg-gray-300 p-3 w-8/12 rounded-sm" name="code" type="text" placeholder="کد"
-                            id="code">
-                        <button type="button" onclick="sendCode(this)"
-                            class="bg-blue-700 min-w-3/10 max-w-4/10 text-center text-white flex items-center rounded-sm justify-center">ارسال
-                            کد</button>
-                    </div>
-                    <!-- @error("password")
-                        <div class="text-red-400">{{ $message }}</div>
-                    @enderror -->
-                    <div class="w-full justify-center flex items-center gap-3 p-2">
-                    <button class="p-3 rounded-sm bg-blue-600 text-white" onclick="signUp(event)">ثبت نام</button>
-                        <span class=" text-lg cursor-pointer" onclick="change('login')">ورود!</span>
-                    </div>
-                </form>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی‌سایت</span>
+                    <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">زیبایی،سرعت،عملکرد</p>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+                <div>
+                    <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M8.649 2.577A10.004 10.004 0 0 1 20.344 6.49a9.995 9.995 0 0 1 1.2 8.486l-.004.01-.005.015a2.958 2.958 0 0 1-2.836 2.001h-2.69a1.037 1.037 0 0 0-.95.68c-.047.13-.068.27-.06.409v.916A3.01 3.01 0 0 1 11.96 22a9.626 9.626 0 0 1-4.195-1l.009.005-.018-.009.01.004a10.1 10.1 0 0 1-5.716-7.996l-.001-.012a9.992 9.992 0 0 1 6.6-10.415Zm3.35 3.429a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2H12ZM8.53 7.518a1 1 0 0 0 0 2h.01a1 1 0 1 0 0-2h-.01Zm6.968 0a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2h-.01ZM6.99 11.004a1 1 0 1 0 0 2H7a1 1 0 1 0 0-2h-.01Z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی ux/ui</span>
+                    <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تجربه کاربری هدفمند و جذاب</p>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm shadow-lg shadow-blue-500/50 inset-shadow-blue-500 pt-1 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+                <div>
+                    <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                    </svg>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">تحلیل کسب‌و‌کار</span>
+                    <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">شناخت دقیق نیازها و فرصت‌ها</p>
+                </div>
             </div>
         </div>
     </div>
-    <script>
-        let api = "{{ url('/api') }}/"
-        var route={
-            userSend_code:'{{route("User.send_code")}}',
-            CheckActivationCode:"{{route('User.CheckActivationCode')}}",
-            userLogincode:"{{route('User.logincode')}}",
-            userLoginPass:"{{route('User.loginPass')}}",
-            usersendLoginCode:"{{route('User.sendLoginCode')}}"
-        }
-    </script>
+    <div class="w-full h-dvh fixed bg-black/50 top-0 right-0 invisible opacity-0 lg:hidden transaition-all duration-300 z-50" id="black_background">
+        <div class="w-2/3 h-full bg-white p-5 translate-x-full transaition-all duration-300 z-50" id="menu_screen">
+            <div class="flex justify-between items-center">
+                <div>
+                    <div class="w-22 items-center">
+                        <img src="{{asset('assets/img/Logo.jpg')}}" alt="" class="w-full object-cover items-center">
+                    </div>
+                </div>
+                <button class="w-5 h-5" onclick="hamberger_menu_items('close')">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-6 fill-black cursor-pointer transition-all duration-400 hover:rotate-180 items-center " onclick="login('clos')">
+                        <path d="M324.5 411.1c6.2 6.2 16.4 6.2 22.6 0s6.2-16.4 0-22.6L214.6 256 347.1 123.5c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L192 233.4 59.5 100.9c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6L169.4 256 36.9 388.5c-6.2 6.2-6.2 16.4 0 22.6s16.4 6.2 22.6 0L192 278.6 324.5 411.1z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="mt-6">
+                <ul class="flex flex-col gap-8">
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="size-6.5 fill-blue-900">
+                            <path d="M272.5 5.7c9-7.6 22.1-7.6 31.1 0l264 224c10.1 8.6 11.4 23.7 2.8 33.8s-23.7 11.3-33.8 2.8L512 245.5V432c0 44.2-35.8 80-80 80H144c-44.2 0-80-35.8-80-80V245.5L39.5 266.3c-10.1 8.6-25.3 7.3-33.8-2.8s-7.3-25.3 2.8-33.8l264-224zM288 55.5L112 204.8V432c0 17.7 14.3 32 32 32h48V312c0-22.1 17.9-40 40-40H344c22.1 0 40 17.9 40 40V464h48c17.7 0 32-14.3 32-32V204.8L288 55.5zM240 464h96V320H240V464z" />
+                        </svg>
+                        <a href="#" class="max-sm:text-[18px]">صفحه اصلی</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg class="size-6.5 fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7 3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1V9a5 5 0 1 1 10 0v7.083A2.919 2.919 0 0 1 14.083 19H14a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2h1a2 2 0 0 0 1.732-1h.351a4.917 4.917 0 0 0 4.83-4H19a3 3 0 0 0 3-3v-2a3 3 0 0 0-3-3 7 7 0 0 0-7-7Zm1.45 3.275a4 4 0 0 0-4.352.976 1 1 0 0 0 1.452 1.376 2.001 2.001 0 0 1 2.836-.067 1 1 0 1 0 1.386-1.442 4 4 0 0 0-1.321-.843Z" clip-rule="evenodd" />
+                        </svg>
+                        <a href="#services" class="max-sm:text-[18px]">خدمات</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-8 text-blue-900">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75"></path>
+                        </svg>
+
+                        <a href="#portfolio" class="max-sm:text-[18px]">نمونه‌کارها</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-6.5 fill-blue-900">
+                            <path d="M0,18V16.43q0-1.08 1.1-1.75T4,14q0.33,0 0.63,0.01T5.2,14.08q-0.35,0.53-0.53,1.1T4.5,16.38V18H0Zm6,0V16.38q0-0.8 0.44-1.46t1.24-1.16T9.59,13T12,12.75q1.33,0 2.44,0.25t1.91,0.75t1.22,1.16T18,16.38V18H6Zm13.5,0V16.38q0-0.65-0.16-1.22t-0.49-1.08q0.27-0.05 0.56-0.06T20,14q1.8,0 2.9,0.66T24,16.43V18H19.5ZM8.13,16H15.9q-0.25-0.5-1.39-0.88T12,14.75T9.49,15.13T8.13,16ZM4,13q-0.82,0-1.41-0.59T2,11q0-0.85 0.59-1.43T4,9Q4.85,9 5.43,9.57T6,11q0,0.82-0.57,1.41T4,13Zm16,0q-0.82,0-1.41-0.59T18,11q0-0.85 0.59-1.43T20,9q0.85,0 1.43,0.57T22,11q0,0.82-0.57,1.41T20,13Zm-8-1q-1.25,0-2.13-0.88T9,9Q9,7.72 9.88,6.86T12,6q1.28,0 2.14,0.86Q15,7.72 15,9q0,1.25-0.86,2.13T12,12Zm0-2q0.43,0 0.71-0.29T13,9q0-0.43-0.29-0.71T12,8T11.29,8.29T11,9q0,0.42 0.29,0.71T12,10Zm0.03,6ZM12,9Z" />
+                        </svg>
+
+                        <a href="#about" class="max-sm:text-[18px]">درباره ما</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-6.5 fill-blue-900">
+                            <path d="M136.2 275.2c16.4-7 35.4-2.4 46.7 11.4l33.2 40.6c46-26.7 84.4-65.1 111.1-111.1L286.7 183c-13.8-11.3-18.5-30.3-11.4-46.7l48-112C330.8 6.7 349.7-3.1 368.4 .9l112 24C498.8 28.8 512 45.1 512 64v0c0 231.2-175.2 421.5-400.1 445.5c-9.8 1-19.7 1.8-29.6 2.2c0 0 0 0 0 0c0 0-.1 0-.1 0c-6.1 .2-12.1 .4-18.3 .4l0 0c-18.9 0-35.2-13.2-39.1-31.6l-24-112c-4-18.7 5.8-37.6 23.4-45.1l112-48zM70.5 464C286.3 460.5 460.5 286.2 464 70.5L364.8 49.2l-43 100.4L357.6 179c18.2 14.9 22.9 40.8 11.1 61.2c-30.9 53.3-75.3 97.7-128.6 128.6c-20.4 11.8-46.3 7.1-61.2-11.1l-29.4-35.9-100.4 43L70.5 464zM464 64s0 0 0 0v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+                        </svg>
+
+                        <a href="#contact" class="max-sm:text-[18px]">تماس با ما</a>
+                    </li>
+                </ul>
+            </div>
+            <hr class="mt-8 w-8/12 mx-auto text-gray-200">
+            <div class="flex flex-col gap-6">
+                <div onclick="login('open')" class="flex items-center justify-center gap-4 mt-7 px-4 py-2 bg-blue-700 rounded-[20px] text-white cursor-pointer">
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="lg:size-5  size-3.5 fill-white">
+                            <path d="M440.6 273.4c4.7-4.5 7.4-10.8 7.4-17.4s-2.7-12.8-7.4-17.4l-176-168c-9.6-9.2-24.8-8.8-33.9 .8s-8.8 24.8 .8 33.9L364.1 232 24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l340.1 0L231.4 406.6c-9.6 9.2-9.9 24.3-.8 33.9s24.3 9.9 33.9 .8l176-168z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div>ثبت نام </div>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <p class="flex text-center font-medium text-[16px] w-[65%]">با ما،ایده‌های دیجیتال خود را به واقعیت تبدیل کنید.</p>
+                </div>
+                <div class="w-full flex justify-center items-center gap-8">
+                    <div >
+                        <a href="" class="items-center">
+                            <svg class="size-8 items-center fill-blue-900" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd" d="M21.7 8.037a4.26 4.26 0 0 0-.789-1.964 2.84 2.84 0 0 0-1.984-.839c-2.767-.2-6.926-.2-6.926-.2s-4.157 0-6.928.2a2.836 2.836 0 0 0-1.983.839 4.225 4.225 0 0 0-.79 1.965 30.146 30.146 0 0 0-.2 3.206v1.5a30.12 30.12 0 0 0 .2 3.206c.094.712.364 1.39.784 1.972.604.536 1.38.837 2.187.848 1.583.151 6.731.2 6.731.2s4.161 0 6.928-.2a2.844 2.844 0 0 0 1.985-.84 4.27 4.27 0 0 0 .787-1.965 30.12 30.12 0 0 0 .2-3.206v-1.516a30.672 30.672 0 0 0-.202-3.206Zm-11.692 6.554v-5.62l5.4 2.819-5.4 2.801Z" clip-rule="evenodd" />
+                            </svg>
+
+                        </a>
+                    </div>
+                    <div >
+                        <a href="" class="items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512 " class="size-8 fill-blue-900 items-center">
+                                <path d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div >
+                        <a href="" class="items-center">
+                            <svg class="size-8 text-blue-900 items-center" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <path fill="currentColor" fill-rule="evenodd" d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="h-dvh fixed bg-black/50 top-0 left-0 w-1/3" onclick="hamberger_menu_items('close')"></div>
+    </div>
+</header>
+
+<div class="fixed top-0 w-full h-dvh flex right-0 justify-center invisible opacity-0 items-center transition-all duration-300 z-50" id="loginpupop">
+    <div class="w-full h-full bg-black/50" onclick="login('clos')"></div>
+    <div class="absolute w-11/12 md:w-6/12 lg:w-4/12  bg-white rounded-sm flex flex-col gap-2 p-5">
+        <div class="flex justify-end">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-5 fill-black cursor-pointer transition-all duration-400 hover:rotate-180" onclick="login('clos')">
+                <path d="M324.5 411.1c6.2 6.2 16.4 6.2 22.6 0s6.2-16.4 0-22.6L214.6 256 347.1 123.5c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L192 233.4 59.5 100.9c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6L169.4 256 36.9 388.5c-6.2 6.2-6.2 16.4 0 22.6s16.4 6.2 22.6 0L192 278.6 324.5 411.1z" />
+            </svg>
+        </div>
+        <div class="w-full flex flex-col items-center sm:justify-between justify-between gap-0">
+            <div class="w-1/3 flex items-center justify-center">
+                <img src="{{asset('storage/home/logo.webp')}}" alt="" class="min-w-40 max-w-40">
+            </div>
+            <form action="{{ route('User.LoginUser') }}" method="POST" id="logInForm" class="w-full mx-auto flex items-center flex-col sm:gap-3 gap-2 rounded-sm sm:p-6 px-4 sm:mt-2">
+                @csrf
+                <h1 class="text-xl font-bold">ورود</h1>
+                <input class="w-full rounded-sm bg-gray-300 p-3 outline-gray-400" name="phoneNumber" type="text" placeholder="شماره تلفن"
+                    id="phoneNumberlogin">
+                <div id="phoneNumberSection"></div>
+
+                <input class="w-full rounded-sm bg-gray-300 p-3 hidden outline-gray-400" name="password" type="password"
+                    placeholder="رمز عبور" id="passwordlogin">
+                <div id="passwordSection"></div>
+
+                <div class="w-full flex gap-2 justify-between" id="codeBox">
+                    <input class="bg-gray-300 p-3 w-8/12 rounded-sm outline-gray-400" name="code" type="text" placeholder="کد"
+                        id="codelogin">
+                    <button type="button" onclick="sendCodelogin(this)"
+                        class="bg-blue-700 min-w-3/10 max-w-4/10 text-center text-white flex items-center rounded-sm justify-center">ارسال
+                        کد</button>
+                </div>
+                <div class="flex justify-between w-full mt-2">
+                    <div class="flex gap-2 items-center">
+                        <button type="button" class=" p-3 rounded-sm bg-blue-600 text-white text-center cursor-pointer" onclick="loginCode(event)"
+                            id="submitBtn">ورود
+                        </button>
+                        <div class="w-9/12 flex flex-col items-center gap-3 p-2">
+                            <span class="text-lg cursor-pointer" onclick="change('signup')">ثبت نام!</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 justify-between mt-4">
+                        <div class="cursor-pointer hover:text-blue-500" onclick="loginWithPass(this)">ورود با پسورد</div>
+                    </div>
+                </div>
+            </form>
+            <form action="{{ route('User.createSignup') }}" method="POST" id="signupForm" class="w-full mx-auto invisible opacity-0 flex items-center flex-col absolute sm:gap-3 gap-2 rounded-3xl sm:p-6 px-4 sm:mt-2">
+                @csrf
+                @if(session('message'))
+                <script>
+                    link = "{{ url('/') }}/";
+                    alert(@json(session('message')));
+                    location.assign(link + 'login')
+                </script>
+                @endif
+                <h1 class="text-2xl font-bold">ثبت نام</h1>
+                <input class="w-full rounded-sm bg-gray-300 p-3" name="phoneNumber" type="text" placeholder="شماره تلفن"
+                    id="phoneNumber" value="{{ old("phoneNumber") }}">
+                <div id="phoneNumberSection"></div>
+                <!-- @error("phoneNumber")
+                        <div class="text-red-500">{{ $message }}</div>
+                    @enderror -->
+                <input class="w-full rounded-sm bg-gray-300 p-3" name="password" type="password" placeholder="رمز عبور"
+                    id="password" value="{{ old("password") }}">
+                <div id="passwordSection"></div>
+
+                <div class="w-full flex gap-2 justify-between">
+                    <input class="bg-gray-300 p-3 w-8/12 rounded-sm" name="code" type="text" placeholder="کد"
+                        id="code">
+                    <button type="button" onclick="sendCode(this)"
+                        class="bg-blue-700 min-w-3/10 max-w-4/10 text-center text-white flex items-center rounded-sm justify-center">ارسال
+                        کد</button>
+                </div>
+                <!-- @error("password")
+                        <div class="text-red-400">{{ $message }}</div>
+                    @enderror -->
+                <div class="w-full justify-center flex items-center gap-3 p-2">
+                    <button class="p-3 rounded-sm bg-blue-600 text-white" onclick="signUp(event)">ثبت نام</button>
+                    <span class=" text-lg cursor-pointer" onclick="change('login')">ورود!</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<script>
+    let api = "{{ url('/api') }}/"
+    var route = {
+        userSend_code: '{{route("User.send_code")}}',
+        CheckActivationCode: "{{route('User.CheckActivationCode')}}",
+        userLogincode: "{{route('User.logincode')}}",
+        userLoginPass: "{{route('User.loginPass')}}",
+        usersendLoginCode: "{{route('User.sendLoginCode')}}"
+    }
+</script>
