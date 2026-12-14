@@ -331,6 +331,9 @@ faq.forEach((item)=>{
             faq.forEach((box)=> {
                 box.parentElement.classList.remove('max-h-100');
                 box.parentElement.classList.add('max-h-15');
+                box.parentElement.classList.remove('bg-[#160F46]');
+                box.parentElement.classList.remove('text-[#fafafa]');
+                
             });
         }
         item.parentElement.classList.toggle('max-h-15');
