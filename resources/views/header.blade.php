@@ -250,29 +250,29 @@
                     </div>
                 </nav>
                 <div class="max-sm:flex flex-col justify-between h-[93%] max-sm:mt-10 max-sm:justify-start max-sm:gap-10">
-                    <div class="max-sm:flex max-sm:flex-col max-sm:gap-6">
+                    <div class="max-sm:flex max-sm:flex-col max-sm:gap-3">
                         <div class="flex justify-center items-center">
-                            <p class="flex bg-blue-700 lg:px-2 max-sm:text-[14px] md:px-2 px-1 py-1 lg:text-[14px] md:text-[11px] text-[10px] font-bold md:font-medium rounded-[30px] text-white lg:mt-4 mt-1">
-{{--                                <svg class="lg:w-5 w-3.5 lg:h-5 h-3.5 text-white ml-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">--}}
-{{--                                    <path fill-rule="evenodd" d="M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10S2 17.523 2 12Zm13.707-1.293a1 1 0 0 0-1.414-1.414L11 12.586l-1.793-1.793a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd"/>--}}
-{{--                                </svg>--}}
+                            <p class="flex bg-blue-700 lg:px-2 max-sm:text-[10px] md:px-2 px-1 py-1 lg:text-[14px] md:text-[11px] text-[10px] font-bold md:font-medium rounded-[30px] text-white lg:mt-4 mt-1">
+                                <!-- <svg class="lg:w-5 w-3.5 lg:h-5 h-3.5 text-white ml-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path fill-rule="evenodd" d="M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10S2 17.523 2 12Zm13.707-1.293a1 1 0 0 0-1.414-1.414L11 12.586l-1.793-1.793a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd"/>
+                                </svg> -->
                                 تیم طراحی‌سایت و مشاوره کسب‌و‌کار دیجیتال 
                             </p>
                         </div>
                         <div class="flex justify-center lg:mt-4 md:mt-4 mt-3">
-                            <h1 class="lg:text-[40px] md:text-[30px] max-sm:text-[21px] text-[20px] text-center font-[700] text-white">
+                            <h1 class="lg:text-[40px] md:text-[30px] max-sm:text-[18px] max-[360px]:text-[10px] text-[20px] text-center font-[700] text-white">
                             <span class="text-white">سایت، نقطه شروع </span><span class="text-blue-500">رشد کسب‌وکار </span>توست. 
                             </h1>
                         </div>
                         <div class="flex justify-center lg:mt-2 md:mt-2 mt-1">
-                            <p class="text-center text-white lg:text-[15px] md:text-[12px] text-[12px] leading-[2] ">ما در برسو برای هرکسب‌وکار، یک مسیر و تجربه متفاوت طراحی می‌کنیم؛<br>
+                            <p class="text-center text-white lg:text-[15px] md:text-[12px] text-[11px] leading-[2] ">ما در برسو برای هرکسب‌وکار، یک مسیر و تجربه متفاوت طراحی می‌کنیم؛<br>
                                 از شناخت نیاز‌های برند ، تا طراحی و توسعه یک سایت حرفه‌ای و هدفمند.</p>
                         </div>
                     </div>    
                     <div class="max-sm:mt-0 max-sm:pt-0">
-                        <div class="flex justify-center gap-2 mt-5 max-sm:mt-0">
+                        <div class="flex max-[360px]:flex-col justify-center gap-2 mt-5 max-sm:mt-0">
                             <div>
-                                <a href="" class="text-white px-6 py-1 max-sm:py-3 bg-blue-700 rounded-[20px] flex items-center gap-1 text-[16px] max-sm:text-[14px] transition-all duration-300 hover:scale-110">
+                                <a href="" class="text-white sm:px-6 px-3 py-1 max-sm:py-3 bg-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] transition-all duration-300 hover:scale-110">
                                     <svg class="w-5 h-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/>
                                     </svg>
@@ -281,8 +281,8 @@
                                 </a>
                             </div>
                             <div>
-                                <a href="" class="text-white px-4 py-1 max-sm:py-3 border border-blue-700 rounded-[20px] flex items-center gap-1 text-[16px] max-sm:text-[14px] lg:bg-linear-to-r transition-all duration-300 hover:scale-110">مشاهده نمونه‌کار‌ها
-                                    <svg class="w-5 h-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                                <a href="" class="text-white px-4 py-1 max-sm:py-3 border border-blue-700 rounded-[20px] flex items-center max-[360px]:justify-center gap-1 text-[16px] max-sm:text-[12px] lg:bg-linear-to-r transition-all duration-300 hover:scale-110">مشاهده نمونه‌کار‌ها
+                                    <svg class="w-5 h-5 text-gray-800 dark:text-white max-[360px]:-order-1 max-[360px]:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l4-4m-4 4 4 4"/>
                                     </svg>
                                 </a>
