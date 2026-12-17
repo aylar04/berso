@@ -380,7 +380,7 @@
                     <div class=" w-full flex max-lg:flex-wrap lg:justify-between justify-center items-center gap-5">
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -396,7 +396,7 @@
                         </a>
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -412,7 +412,7 @@
                         </a>
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -452,7 +452,7 @@
         </section>
 
         <!-- Review Section -->
-        <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
+        <!-- <section class="w-full bg-[#fafafa] text-[#160F46] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
                 <div class="max-xl:relative py-15 flex max-xl:flex-col justify-between items-center gap-10">
 
@@ -468,22 +468,147 @@
                     </div>
 
                     <div class="2xl:w-80/100 xl:w-70/100 w-full flex justify-between items-center gap-5">
-                        <!-- <div class="lg:w-1/3 border border-[#160F46] hidden lg:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] hidden sm:flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div>
-                        <div class="sm:w-1/2 lg:w-1/3 border border-[#160F46] flex justify-center items-center rounded-lg reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <img src="{{asset('assets/img/Portfolio.webp')}}" alt="question mark image" class="p-3">
-                        </div> -->
+                     
                     </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section class="w-full flex justify-center bg-white text-slate-800 py-15">
+            <div class="w-10/12">
+                <!-- عنوان -->
+                <div class="mb-8 text-center sm:mb-10">
+                    <span class="mb-2 inline-flex rounded-full border border-sky-200 bg-sky-50 px-4 py-1 sm:text-sm text-xs font-bold text-sky-700">
+                        تعرفه‌های طراحی سایت
+                    </span>
+                    <h1 class="sm:text-2xl text-xl font-bold tracking-tight text-slate-900 lg:text-3xl">
+                        پلن‌های طراحی سایت برسو
+                    </h1>
+                    <p class="mt-2 max-lg:text-sm max-sm:text-xs font-medium text-slate-600 ">
+                        با توجه به نیاز کسب‌وکار خود، بهترین پلن را انتخاب کنید.
+                    </p>
+                </div>
+
+                <!-- کارت‌ها -->
+                <div class="lg:grid items-stretch gap-5 lg:grid-cols-3 max-lg:flex max-lg:flex-wrap max-sm:flex-col max-lg:justify-center md:gap-4 lg:gap-6">
+
+                    <!-- پلن شروع -->
+                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_15px_3px_#0f172a0b] sm:px-6">
+                        <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
+
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="sm:size-6 size-4.5 fill-[#1669FC]">
+                                <path d="M384 305l0 127L224 512l0-142c0-21.8-8.6-42.6-24-58c-15.3-15.3-36.1-24-57.9-24L0 287.6 80 128l127 0C294.1-15.5 431.8-8.4 502.7 9.3C520.4 80.2 527.5 217.9 384 305zm40-177a40 40 0 1 0 -80 0 40 40 0 1 0 80 0zM166.5 470C117 519.5 .5 511.5 .5 511.5s-8-116.5 41.5-166c34.4-34.4 90.1-34.4 124.5 0s34.4 90.1 0 124.5zm-46.7-36.4c11.4-11.4 11.4-30 0-41.4s-30-11.4-41.4 0c-16.5 16.5-13.8 55.2-13.8 55.2s38.7 2.7 55.2-13.8z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-center sm:text-xl font-bold text-slate-900">شروع</h2>
+                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای کوچک</p>
+                        <p class="mt-4 text-center text-sm  text-slate-900">
+                            از <span class="lg:text-xl text-lg font-bold">۹,۹۰۰,۰۰۰</span> تومان
+                        </p>
+                        <div class="my-3 border-t border-slate-100"></div>
+                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>طراحی شرکتی و مینیمال</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>سئو پایه و بهینه‌سازی سرعت</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>پشتیبانی ۳ ماهه</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>مشاوره اولیه رایگان</span></li>
+                        </ul>
+                        <a href="#contact" class="flex h-10 items-center justify-center rounded-full border border-sky-500 max-sm:text-sm  font-bold text-sky-700 transition hover:bg-sky-50">
+                            انتخاب پلن
+                        </a>
+                    </article>
+
+                    <!-- پلن پیشرفته؛ پیشنهاد ویژه -->
+                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border-2 border-blue-500 bg-white px-5 pb-5 pt-7 shadow-[0_10px_30px_rgba(37,99,235,0.10)] sm:px-6 md:-mt-1 md:mb-0">
+                        <div class="absolute -top-3 right-1/2 flex -translate-x-1/2 translate-x-1/2 items-center gap-1 rounded-full bg-blue-600 px-4 py-1 text-[10px] sm:text-sm font-bold text-white shadow-sm text-nowrap">
+                            <svg viewBox="0 0 20 20" class="h-3.5 w-3.5 fill-current" aria-hidden="true">
+                                <path d="m10 1.8 2.45 5 5.52.8-3.99 3.89.94 5.5L10 14.4l-4.92 2.59.94-5.5L2.03 7.6l5.52-.8L10 1.8Z" />
+                            </svg>
+                            پیشنهاد ویژه
+                        </div>
+                        <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
+                            <svg viewBox="0 0 24 24" class="sm:size-6 size-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 8.5h16v9H4z" />
+                                <path d="M8 8.5V6h8v2.5M9 12h6M10 15h4" />
+                                <path d="m12 3 .8 1.5L14.5 5l-1.7.5L12 7l-.8-1.5L9.5 5l1.7-.5L12 3Z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-center sm:text-xl font-bold text-slate-900">پیشرفته</h2>
+                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای حرفه‌ای‌تر</p>
+                        <p class="mt-4 text-center text-sm  text-slate-900">
+                            از <span class="lg:text-xl text-lg font-bold">۲۴,۹۰۰,۰۰۰</span> تومان
+                        </p>
+                        <div class="my-3 border-t border-slate-100"></div>
+                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>همه امکانات پلن حرفه‌ای</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>امکانات اختصاصی بیشتر</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>پشتیبانی ۱۲ ماهه</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>بهینه‌سازی پیشرفته سرعت و سئو</span></li>
+                        </ul>
+                        <a href="#contact" class="flex h-10 items-center justify-center rounded-full bg-blue-600 max-sm:text-sm  font-bold text-white transition hover:bg-blue-700">
+                            انتخاب پلن
+                        </a>
+                    </article>
+
+                    <!-- پلن حرفه‌ای -->
+                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_15px_3px_#0f172a0b] sm:px-6">
+                        <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
+                           
+                            <svg xmlns="http://www.w3.org/2000/svg" class="sm:size-6 size-4.5" viewBox="0 0 24 24" fill="none" stroke="#0875D1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 3h12l4 6-10 12L2 9l4-6Z" />
+                                <path d="M2 9h20" />
+                                <path d="m6 3 2 6 4 12 4-12 2-6" />
+                                <path d="M8 9h8" />
+                            </svg>
+
+                        </div>
+                        <h2 class="text-center sm:text-xl font-bold text-slate-900">حرفه‌ای</h2>
+                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای در حال رشد</p>
+                        <p class="mt-4 text-center text-sm  text-slate-900">
+                            از <span class="lg:text-xl text-lg font-bold">۱۴,۹۰۰,۰۰۰</span> تومان
+                        </p>
+                        <div class="my-3 border-t border-slate-100"></div>
+                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>طراحی اختصاصی و مدرن</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>بهینه‌سازی برای موتورهای جستجو</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>پشتیبانی ۶ ماهه</span></li>
+                            <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
+                                    <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg><span>مشاوره و آموزش رایگان</span></li>
+                        </ul>
+                        <a href="#contact" class="flex h-10 items-center justify-center rounded-full border border-sky-500 max-sm:text-sm  font-bold text-sky-700 transition hover:bg-sky-50">
+                            انتخاب پلن
+                        </a>
+                    </article>
+
                 </div>
             </div>
         </section>
 
         <!-- Article Section -->
-        
+
         <section class="w-full bg-[#160F46] text-[#fafafa] reveal translate-y-10 opacity-0 transition-all duration-400 ease-out">
             <div class="w-10/12 mx-auto">
                 <div class="max-xl:relative py-15 flex max-xl:flex-col justify-between items-center gap-10">
@@ -492,7 +617,7 @@
                     <div class=" w-full flex max-lg:flex-wrap lg:justify-between justify-center items-center gap-5">
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -508,7 +633,7 @@
                         </a>
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -524,7 +649,7 @@
                         </a>
                         <a href="##" class="xl:w-65 lg:w-75 sm:w-64 md:w-77 w-full xl:h-55 lg:h-65 sm:h-54 md:h-67 h-65 bg-white flex flex-col justify-center items-center rounded-[16px] overflow-hidden reveal translate-y-10 opacity-0 transition-all duration-600 ease-out p-2 group">
                             <div class="w-full h-7/10">
-                                <img src="{{asset('assets/img/Screenshot (37).png')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
+                                <img src="{{asset('assets/img/rezume_berso.webp')}}" alt="question mark image" class="bg-red-500 rounded-[8px] w-full h-full">
                             </div>
                             <div class="w-full h-3/10 flex justify-between items-center bg-white text-[#160F46] font-[500]">
                                 <div class="">
@@ -538,7 +663,7 @@
                                 </div>
                             </div>
                         </a>
-                       
+
                     </div>
 
                     <!-- left content -->

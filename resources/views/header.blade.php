@@ -325,8 +325,8 @@
                 <img src="{{asset('assets/img/+10.png')}}" alt="" class="w-full transition-all duration-300 group-hover:scale-[1.2] group-hover:saturate-[200%] group-hover:rotate-10 animate-pic">
             </div>
         </div>
-        <div class="lg:grid hidden md:grid lg:grid-cols-5 grid-cols-5 justify-center lg:gap-10 gap-10 w-full mx-auto pb-3">
-            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-300 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+        <div class="lg:grid hidden md:grid lg:grid-cols-5 grid-cols-5 justify-center lg:gap-10 gap-4 w-full mx-auto pb-3">
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 py-2 shadow-lg shadow-blue-500/50 transition-all duration-300 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
                 <div>
                     <svg class="lg:size-7 size-5 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4.5V19a1 1 0 0 0 1 1h15M7 14l4-4 4 4 5-5m0 0h-3.207M20 9v3.207" />
@@ -334,11 +334,11 @@
 
                 </div>
                 <div class="flex flex-col justify-center items-center">
-                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">مشاوره دیجیتال</span>
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[11px]">مشاوره دیجیتال</span>
                     <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">مسیر رشد ِتصمیم‌های بهتر</p>
                 </div>
             </div>
-            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 py-2 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
                 <div>
                     <svg class="lg:size-8 size-5 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="m8 8-4 4 4 4m8 0 4-4-4-4m-2-3-4 14" />
@@ -346,11 +346,11 @@
 
                 </div>
                 <div class="flex flex-col justify-center items-center">
-                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">توسعه و برنامه نویسی</span>
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[11px]">توسعه و برنامه نویسی</span>
                     <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تکنولوژی،امنیت،پایداری</p>
                 </div>
             </div>
-            <div class="lg:flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+            <div class="lg:flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 py-2 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
                 <div class="flex justify-center">
                     <svg class="lg:size-7 size-5 text-white " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5.35709 16V5.78571c0-.43393.34822-.78571.77777-.78571H18.5793c.4296 0 .7778.35178.7778.78571V16M5.35709 16h-1c-.55229 0-1 .4477-1 1v1c0 .5523.44771 1 1 1H20.3571c.5523 0 1-.4477 1-1v-1c0-.5523-.4477-1-1-1h-1M5.35709 16H19.3571M9.35709 8l2.62501 2.5L9.35709 13m4.00001 0h2" />
@@ -358,29 +358,29 @@
 
                 </div>
                 <div class="flex flex-col justify-center items-center">
-                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی‌سایت</span>
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[11px]">طراحی‌سایت</span>
                     <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">زیبایی،سرعت،عملکرد</p>
                 </div>
             </div>
-            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 pt-1 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm inset-shadow-blue-500 py-2 shadow-lg shadow-blue-500/50 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
                 <div>
                     <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
                         <path fill-rule="evenodd" d="M8.649 2.577A10.004 10.004 0 0 1 20.344 6.49a9.995 9.995 0 0 1 1.2 8.486l-.004.01-.005.015a2.958 2.958 0 0 1-2.836 2.001h-2.69a1.037 1.037 0 0 0-.95.68c-.047.13-.068.27-.06.409v.916A3.01 3.01 0 0 1 11.96 22a9.626 9.626 0 0 1-4.195-1l.009.005-.018-.009.01.004a10.1 10.1 0 0 1-5.716-7.996l-.001-.012a9.992 9.992 0 0 1 6.6-10.415Zm3.35 3.429a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2H12ZM8.53 7.518a1 1 0 0 0 0 2h.01a1 1 0 1 0 0-2h-.01Zm6.968 0a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2h-.01ZM6.99 11.004a1 1 0 1 0 0 2H7a1 1 0 1 0 0-2h-.01Z" clip-rule="evenodd" />
                     </svg>
                 </div>
                 <div class="flex flex-col justify-center items-center">
-                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">طراحی ux/ui</span>
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[11px]">طراحی ux/ui</span>
                     <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">تجربه کاربری هدفمند و جذاب</p>
                 </div>
             </div>
-            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm shadow-lg shadow-blue-500/50 inset-shadow-blue-500 pt-1 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
+            <div class="flex flex-col justify-center items-center gap-1 backdrop-blur-sm rounded-[20px] inset-shadow-sm shadow-lg shadow-blue-500/50 inset-shadow-blue-500 py-2 transition-all duration-500 hover:scale-[1.2] hover:saturate-[10px] hover:cursor-pointer">
                 <div>
                     <svg class="lg:size-7 size-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                         <path stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
                     </svg>
                 </div>
                 <div class="flex flex-col justify-center items-center">
-                    <span class="text-blue-100 font-bold lg:text-[14px] text-[12px]">تحلیل کسب‌و‌کار</span>
+                    <span class="text-blue-100 font-bold lg:text-[14px] text-[11px]">تحلیل کسب‌و‌کار</span>
                     <p class="text-blue-500 font-bold text-blue-300 text-[12px] tracking-[2px] lg:block hidden">شناخت دقیق نیازها و فرصت‌ها</p>
                 </div>
             </div>
