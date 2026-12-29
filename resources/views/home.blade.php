@@ -484,7 +484,7 @@
                     <h1 class="sm:text-2xl text-xl font-bold tracking-tight text-slate-900 lg:text-3xl">
                         پلن‌های طراحی سایت برسو
                     </h1>
-                    <p class="mt-2 max-lg:text-sm max-sm:text-xs font-medium text-slate-600 ">
+                    <p class="mt-2 max-sm:text-sm  font-medium text-slate-600 ">
                         با توجه به نیاز کسب‌وکار خود، بهترین پلن را انتخاب کنید.
                     </p>
                 </div>
@@ -493,7 +493,7 @@
                 <div class="lg:grid items-stretch gap-5 lg:grid-cols-3 max-lg:flex max-lg:flex-wrap max-sm:flex-col max-lg:justify-center md:gap-4 lg:gap-6">
 
                     <!-- پلن شروع -->
-                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_15px_3px_#0f172a0b] sm:px-6">
+                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_30px_9px_#2730450d] sm:px-6">
                         <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
 
 
@@ -501,13 +501,13 @@
                                 <path d="M384 305l0 127L224 512l0-142c0-21.8-8.6-42.6-24-58c-15.3-15.3-36.1-24-57.9-24L0 287.6 80 128l127 0C294.1-15.5 431.8-8.4 502.7 9.3C520.4 80.2 527.5 217.9 384 305zm40-177a40 40 0 1 0 -80 0 40 40 0 1 0 80 0zM166.5 470C117 519.5 .5 511.5 .5 511.5s-8-116.5 41.5-166c34.4-34.4 90.1-34.4 124.5 0s34.4 90.1 0 124.5zm-46.7-36.4c11.4-11.4 11.4-30 0-41.4s-30-11.4-41.4 0c-16.5 16.5-13.8 55.2-13.8 55.2s38.7 2.7 55.2-13.8z" />
                             </svg>
                         </div>
-                        <h2 class="text-center sm:text-xl font-bold text-slate-900">شروع</h2>
-                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای کوچک</p>
+                        <h2 class="text-center sm:text-xl text-lg font-bold text-slate-900">شروع</h2>
+                        <p class="mt-1 text-center max-sm:text-sm  text-slate-500">برای کسب‌وکارهای کوچک</p>
                         <p class="mt-4 text-center text-sm  text-slate-900">
-                            از <span class="lg:text-xl text-lg font-bold">۹,۹۰۰,۰۰۰</span> تومان
+                            از <span class="text-xl font-bold">۹,۹۰۰,۰۰۰</span> تومان
                         </p>
                         <div class="my-3 border-t border-slate-100"></div>
-                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                        <ul class="mb-5 flex-1 space-y-3  leading-5 text-slate-600 max-sm:text-sm">
                             <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
                                     <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg><span>طراحی شرکتی و مینیمال</span></li>
@@ -535,19 +535,19 @@
                             پیشنهاد ویژه
                         </div>
                         <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
-                            <svg viewBox="0 0 24 24" class="sm:size-6 size-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M4 8.5h16v9H4z" />
                                 <path d="M8 8.5V6h8v2.5M9 12h6M10 15h4" />
                                 <path d="m12 3 .8 1.5L14.5 5l-1.7.5L12 7l-.8-1.5L9.5 5l1.7-.5L12 3Z" />
                             </svg>
                         </div>
-                        <h2 class="text-center sm:text-xl font-bold text-slate-900">پیشرفته</h2>
-                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای حرفه‌ای‌تر</p>
+                        <h2 class="text-center sm:text-xl text-lg font-bold text-slate-900">پیشرفته</h2>
+                        <p class="mt-1 text-center max-sm:text-sm text-slate-500">برای کسب‌وکارهای حرفه‌ای‌تر</p>
                         <p class="mt-4 text-center text-sm  text-slate-900">
-                            از <span class="lg:text-xl text-lg font-bold">۲۴,۹۰۰,۰۰۰</span> تومان
+                            از <span class="text-xl font-bold">۲۴,۹۰۰,۰۰۰</span> تومان
                         </p>
                         <div class="my-3 border-t border-slate-100"></div>
-                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                        <ul class="mb-5 flex-1 space-y-3  leading-5 text-slate-600 max-sm:text-sm">
                             <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
                                     <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg><span>همه امکانات پلن حرفه‌ای</span></li>
@@ -567,10 +567,10 @@
                     </article>
 
                     <!-- پلن حرفه‌ای -->
-                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_15px_3px_#0f172a0b] sm:px-6">
+                    <article class="max-lg:w-45/100 max-sm:w-full relative flex flex-col rounded-2xl border border-slate-100 bg-white px-5 pb-5 pt-6 shadow-[0_0_30px_9px_#2730450d] sm:px-6">
                         <div class="mx-auto mb-2 flex sm:p-3.5 p-3 items-center justify-center rounded-full bg-sky-50 text-blue-600">
                            
-                            <svg xmlns="http://www.w3.org/2000/svg" class="sm:size-6 size-4.5" viewBox="0 0 24 24" fill="none" stroke="#0875D1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="size-6" viewBox="0 0 24 24" fill="none" stroke="#0875D1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M6 3h12l4 6-10 12L2 9l4-6Z" />
                                 <path d="M2 9h20" />
                                 <path d="m6 3 2 6 4 12 4-12 2-6" />
@@ -578,13 +578,13 @@
                             </svg>
 
                         </div>
-                        <h2 class="text-center sm:text-xl font-bold text-slate-900">حرفه‌ای</h2>
-                        <p class="mt-1 text-center sm:text-sm text-xs text-slate-500">برای کسب‌وکارهای در حال رشد</p>
+                        <h2 class="text-center sm:text-xl text-lg font-bold text-slate-900">حرفه‌ای</h2>
+                        <p class="mt-1 text-center max-sm:text-sm  text-slate-500">برای کسب‌وکارهای در حال رشد</p>
                         <p class="mt-4 text-center text-sm  text-slate-900">
-                            از <span class="lg:text-xl text-lg font-bold">۱۴,۹۰۰,۰۰۰</span> تومان
+                            از <span class="text-xl font-bold">۱۴,۹۰۰,۰۰۰</span> تومان
                         </p>
                         <div class="my-3 border-t border-slate-100"></div>
-                        <ul class="mb-5 flex-1 space-y-3 text-[11px] leading-5 text-slate-600 sm:text-sm">
+                        <ul class="mb-5 flex-1 space-y-3  leading-5 text-slate-600 max-sm:text-sm">
                             <li class="flex items-start gap-2"><svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600" viewBox="0 0 20 20" fill="none">
                                     <path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg><span>طراحی اختصاصی و مدرن</span></li>
@@ -703,8 +703,8 @@
                     <!-- left-content -->
                     <div class="md:w-50/100 w-full flex flex-col gap-5">
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
-                                <div class="faq min-h-15 max-lg:text-sm/6 xl:text-lg max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-slate-200 shadow-[0_0_19px_6px_#1c2c510d] font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                                <div class="faq min-h-15 max-lg:text-sm/6 xl:text-lg max-md:font-bold p-5 flex justify-between items-center gap-5 select-none">
                                     <p>هزینه طراحی سایت چقدر است؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -717,7 +717,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46]  font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-slate-200 shadow-[0_0_19px_6px_#1c2c510d] font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 max-lg:text-sm/6 xl:text-lg max-md:font-semibold p-5 flex justify-between items-center gap-5 select-none">
                                     <p>مدت زمان تحویل پروژه چقدر است؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
@@ -731,7 +731,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-slate-200 shadow-[0_0_19px_6px_#1c2c510d] font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none  max-lg:text-sm/6 xl:text-lg">
                                     <p>بعد از تحویل سایت تا چه مدت پشتیبانی رایگان انجام می&#x200C;شود؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
@@ -745,7 +745,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="w-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-slate-200 shadow-[0_0_19px_6px_#1c2c510d] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none max-lg:text-sm/6 xl:text-lg">
                                     <p>برای شروع همکاری چه کار باید انجام دهم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
@@ -763,7 +763,7 @@
                         </div>
 
                         <div class="reveal translate-y-10 opacity-0 transition-all duration-600 ease-out">
-                            <div class="ww-full flex max-h-15 overflow-y-hidden flex-col gap-5 border border-[#160F46] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
+                            <div class="ww-full flex max-h-15 overflow-y-hidden flex-col gap-5border border-slate-200 shadow-[0_0_19px_6px_#1c2c510d] text-lg font-medium rounded-lg transition-all duration-300 hover:-translate-y-2 hover:bg-[#160F46] hover:text-[#fafafa] delay-50 cursor-pointer">
                                 <div class="faq min-h-15 p-5 flex justify-between items-center gap-5 select-none max-lg:text-sm/6 xl:text-lg">
                                     <p>تا چند بار اجازه تغییر طرح سایت را دارم؟</p>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5 shrink-0 max-md:size-4 transition-all duration-300 delay-50">
